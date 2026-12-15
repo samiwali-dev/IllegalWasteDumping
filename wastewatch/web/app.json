@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "WasteWatch",
+    "slug": "wastewatch",
+    "version": "4.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "ios": { "bundleIdentifier": "org.wastewatch.app", "supportsTablet": true },
+    "android": { "package": "org.wastewatch.app" },
+    "web": { "bundler": "metro", "output": "single", "name": "WasteWatch" }
+  }
+}

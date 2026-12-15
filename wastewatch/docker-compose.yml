@@ -1,0 +1,32 @@
+# Wastewatch v4. Run from the wastewatch/ folder:
+#   CPU:  docker compose --profile cpu up -d --build
+#   GPU:  docker compose --profile gpu up -d --build    (NVIDIA driver + container toolkit)
+# Then open http://localhost:8000
+x-common: &common
+  ports: ["8000:8000"]
+  restart: unless-stopped
+  volumes:
+    # MIVIA videos and labels (samples = validation videos; labelling page)
+    - "../datasets/MIVIA-IWDD 500:/data/MIVIA-IWDD 500:ro"
+    - "../datasets/labels_v4:/data/labels_v4"
+    - evidence:/app/wastewatch/runtime   # database, uploads, incidents (WASTEWATCH_HOME)
+
+services:
+  web:
+    <<: *common
+    build: { context: .., dockerfile: wastewatch/Dockerfile }
+    image: wastewatch:cpu
+    profiles: ["cpu"]
+
+  web-gpu:
+    <<: *common
+    build: { context: .., dockerfile: wastewatch/Dockerfile, args: { TORCH_INDEX: "https://download.pytorch.org/whl/cu128" } }
+    image: wastewatch:gpu
+    profiles: ["gpu"]
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: 1, capabilities: [gpu] }]
+
+volumes:
+  evidence:

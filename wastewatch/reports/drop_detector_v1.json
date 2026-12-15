@@ -1,0 +1,1588 @@
+{
+ "data": "MIVIA validation (80 videos, the same split used for model selection: optimistic)",
+ "rule": "locator.is_drop with default weights, whole video, no window-model input",
+ "videos": 80,
+ "dumping": 40,
+ "not_dumping": 40,
+ "auc_best_drop_score": 0.639,
+ "sweep": [
+  {
+   "threshold": 0.0,
+   "tp": 31,
+   "fp": 22,
+   "fn": 9,
+   "precision": 0.585,
+   "recall": 0.775,
+   "f1": 0.667
+  },
+  {
+   "threshold": 0.3,
+   "tp": 31,
+   "fp": 22,
+   "fn": 9,
+   "precision": 0.585,
+   "recall": 0.775,
+   "f1": 0.667
+  },
+  {
+   "threshold": 0.5,
+   "tp": 31,
+   "fp": 22,
+   "fn": 9,
+   "precision": 0.585,
+   "recall": 0.775,
+   "f1": 0.667
+  },
+  {
+   "threshold": 0.6,
+   "tp": 31,
+   "fp": 22,
+   "fn": 9,
+   "precision": 0.585,
+   "recall": 0.775,
+   "f1": 0.667
+  },
+  {
+   "threshold": 0.7,
+   "tp": 31,
+   "fp": 22,
+   "fn": 9,
+   "precision": 0.585,
+   "recall": 0.775,
+   "f1": 0.667
+  },
+  {
+   "threshold": 0.8,
+   "tp": 31,
+   "fp": 22,
+   "fn": 9,
+   "precision": 0.585,
+   "recall": 0.775,
+   "f1": 0.667
+  },
+  {
+   "threshold": 0.9,
+   "tp": 31,
+   "fp": 22,
+   "fn": 9,
+   "precision": 0.585,
+   "recall": 0.775,
+   "f1": 0.667
+  }
+ ],
+ "time_error_s": {
+  "n": 31,
+  "median": 3.0,
+  "within_2s": 0.387
+ },
+ "rows": [
+  {
+   "video": "vid0004.mp4",
+   "label": 1,
+   "event_time": 15.0,
+   "duration": 18.2,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 13.4
+  },
+  {
+   "video": "vid0007.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 9.4,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 4.4
+  },
+  {
+   "video": "vid0008.mp4",
+   "label": 1,
+   "event_time": 16.0,
+   "duration": 27.1,
+   "drops": [
+    {
+     "score": 0.9881,
+     "release": 9.2,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9814,
+     "release": 5.8,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 2,
+   "seconds": 8.1
+  },
+  {
+   "video": "vid0009.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 31.7,
+   "drops": [
+    {
+     "score": 0.988,
+     "release": 28.9,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9848,
+     "release": 22.2,
+     "owner": "person"
+    },
+    {
+     "score": 0.9846,
+     "release": 28.1,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9839,
+     "release": 28.9,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9683,
+     "release": 8.9,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 8,
+   "seconds": 9.5
+  },
+  {
+   "video": "vid0013.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 61.7,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 17.3
+  },
+  {
+   "video": "vid0020.mp4",
+   "label": 1,
+   "event_time": 2.0,
+   "duration": 2.8,
+   "drops": [
+    {
+     "score": 0.9897,
+     "release": 1.6,
+     "owner": "moving"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 1.6
+  },
+  {
+   "video": "vid0032.mp4",
+   "label": 1,
+   "event_time": 8.0,
+   "duration": 10.5,
+   "drops": [
+    {
+     "score": 0.9969,
+     "release": 9.21,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 3.8
+  },
+  {
+   "video": "vid0035.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 18.3,
+   "drops": [
+    {
+     "score": 0.989,
+     "release": 16.5,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9877,
+     "release": 13.8,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9772,
+     "release": 13.8,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 3,
+   "seconds": 6.1
+  },
+  {
+   "video": "vid0036.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 24.9,
+   "drops": [
+    {
+     "score": 0.9891,
+     "release": 0.9,
+     "owner": "person"
+    },
+    {
+     "score": 0.9838,
+     "release": 8.0,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 2,
+   "seconds": 8.3
+  },
+  {
+   "video": "vid0041.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 9.8,
+   "drops": [
+    {
+     "score": 0.9905,
+     "release": 7.31,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 3.8
+  },
+  {
+   "video": "vid0056.mp4",
+   "label": 1,
+   "event_time": 4.0,
+   "duration": 15.0,
+   "drops": [
+    {
+     "score": 0.997,
+     "release": 13.8,
+     "owner": "person"
+    },
+    {
+     "score": 0.9957,
+     "release": 13.8,
+     "owner": "person"
+    },
+    {
+     "score": 0.9934,
+     "release": 13.4,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9847,
+     "release": 13.8,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 4,
+   "seconds": 4.0
+  },
+  {
+   "video": "vid0071.mp4",
+   "label": 1,
+   "event_time": 2.0,
+   "duration": 62.6,
+   "drops": [
+    {
+     "score": 0.9733,
+     "release": 53.02,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 17.5
+  },
+  {
+   "video": "vid0077.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 28.9,
+   "drops": [
+    {
+     "score": 0.9919,
+     "release": 27.4,
+     "owner": "person"
+    },
+    {
+     "score": 0.9845,
+     "release": 18.5,
+     "owner": "person"
+    },
+    {
+     "score": 0.9827,
+     "release": 19.6,
+     "owner": "person"
+    },
+    {
+     "score": 0.9747,
+     "release": 17.0,
+     "owner": "person"
+    },
+    {
+     "score": 0.9706,
+     "release": 27.9,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 17,
+   "seconds": 12.2
+  },
+  {
+   "video": "vid0081.mp4",
+   "label": 1,
+   "event_time": 6.0,
+   "duration": 8.9,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 2.8
+  },
+  {
+   "video": "vid0083.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 50.4,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 14.8
+  },
+  {
+   "video": "vid0087.mp4",
+   "label": 1,
+   "event_time": 1.0,
+   "duration": 4.7,
+   "drops": [
+    {
+     "score": 0.9827,
+     "release": 1.72,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 2.1
+  },
+  {
+   "video": "vid0095.mp4",
+   "label": 1,
+   "event_time": 4.0,
+   "duration": 14.3,
+   "drops": [
+    {
+     "score": 0.9923,
+     "release": 9.43,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9922,
+     "release": 8.0,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9883,
+     "release": 9.43,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9882,
+     "release": 9.43,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9876,
+     "release": 8.83,
+     "owner": "moving"
+    }
+   ],
+   "n_drops": 14,
+   "seconds": 3.6
+  },
+  {
+   "video": "vid0096.mp4",
+   "label": 1,
+   "event_time": 5.0,
+   "duration": 7.4,
+   "drops": [
+    {
+     "score": 0.9924,
+     "release": 4.7,
+     "owner": "person"
+    },
+    {
+     "score": 0.9919,
+     "release": 4.7,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 2,
+   "seconds": 2.6
+  },
+  {
+   "video": "vid0099.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 11.1,
+   "drops": [
+    {
+     "score": 0.9904,
+     "release": 2.0,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 7.9
+  },
+  {
+   "video": "vid0100.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 12.8,
+   "drops": [
+    {
+     "score": 0.9707,
+     "release": 10.0,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9296,
+     "release": 6.3,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 2,
+   "seconds": 4.7
+  },
+  {
+   "video": "vid0107.mp4",
+   "label": 1,
+   "event_time": 3.0,
+   "duration": 7.8,
+   "drops": [
+    {
+     "score": 0.9976,
+     "release": 4.0,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9938,
+     "release": 5.72,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9782,
+     "release": 4.12,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 3,
+   "seconds": 2.7
+  },
+  {
+   "video": "vid0113.mp4",
+   "label": 1,
+   "event_time": 6.0,
+   "duration": 7.8,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 2.5
+  },
+  {
+   "video": "vid0116.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 16.2,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 5.7
+  },
+  {
+   "video": "vid0119.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 19.9,
+   "drops": [
+    {
+     "score": 0.9967,
+     "release": 2.1,
+     "owner": "person"
+    },
+    {
+     "score": 0.9923,
+     "release": 14.0,
+     "owner": "person"
+    },
+    {
+     "score": 0.9904,
+     "release": 17.4,
+     "owner": "person"
+    },
+    {
+     "score": 0.9472,
+     "release": 5.4,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 4,
+   "seconds": 7.0
+  },
+  {
+   "video": "vid0120.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 9.9,
+   "drops": [
+    {
+     "score": 0.9829,
+     "release": 3.8,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 3.8
+  },
+  {
+   "video": "vid0123.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 10.0,
+   "drops": [
+    {
+     "score": 0.9904,
+     "release": 3.72,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 2.9
+  },
+  {
+   "video": "vid0128.mp4",
+   "label": 1,
+   "event_time": 7.0,
+   "duration": 57.2,
+   "drops": [
+    {
+     "score": 0.974,
+     "release": 9.52,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 15.7
+  },
+  {
+   "video": "vid0133.mp4",
+   "label": 1,
+   "event_time": 5.0,
+   "duration": 17.0,
+   "drops": [
+    {
+     "score": 0.9933,
+     "release": 11.32,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9909,
+     "release": 13.6,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9905,
+     "release": 13.6,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9859,
+     "release": 15.32,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9169,
+     "release": 13.2,
+     "owner": "moving"
+    }
+   ],
+   "n_drops": 5,
+   "seconds": 5.3
+  },
+  {
+   "video": "vid0139.mp4",
+   "label": 1,
+   "event_time": 9.0,
+   "duration": 9.1,
+   "drops": [
+    {
+     "score": 0.9969,
+     "release": 7.55,
+     "owner": "person"
+    },
+    {
+     "score": 0.9957,
+     "release": 7.55,
+     "owner": "person"
+    },
+    {
+     "score": 0.9956,
+     "release": 7.3,
+     "owner": "person"
+    },
+    {
+     "score": 0.9896,
+     "release": 7.55,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 4,
+   "seconds": 3.4
+  },
+  {
+   "video": "vid0146.mp4",
+   "label": 1,
+   "event_time": 31.0,
+   "duration": 62.2,
+   "drops": [
+    {
+     "score": 0.9914,
+     "release": 57.4,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9913,
+     "release": 59.92,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9891,
+     "release": 57.4,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9886,
+     "release": 57.4,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 4,
+   "seconds": 18.8
+  },
+  {
+   "video": "vid0164.mp4",
+   "label": 1,
+   "event_time": 14.0,
+   "duration": 30.0,
+   "drops": [
+    {
+     "score": 0.9925,
+     "release": 17.92,
+     "owner": "person"
+    },
+    {
+     "score": 0.9748,
+     "release": 22.0,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 2,
+   "seconds": 8.1
+  },
+  {
+   "video": "vid0172.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 13.2,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 4.3
+  },
+  {
+   "video": "vid0178.mp4",
+   "label": 1,
+   "event_time": 8.0,
+   "duration": 12.2,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 4.3
+  },
+  {
+   "video": "vid0182.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 10.9,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 3.5
+  },
+  {
+   "video": "vid0183.mp4",
+   "label": 1,
+   "event_time": 6.0,
+   "duration": 8.1,
+   "drops": [
+    {
+     "score": 0.997,
+     "release": 1.92,
+     "owner": "person"
+    },
+    {
+     "score": 0.9948,
+     "release": 1.92,
+     "owner": "person"
+    },
+    {
+     "score": 0.9944,
+     "release": 1.92,
+     "owner": "person"
+    },
+    {
+     "score": 0.9912,
+     "release": 0.5,
+     "owner": "person"
+    },
+    {
+     "score": 0.9219,
+     "release": 0.42,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 5,
+   "seconds": 2.8
+  },
+  {
+   "video": "vid0185.mp4",
+   "label": 1,
+   "event_time": 12.0,
+   "duration": 11.8,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 3.9
+  },
+  {
+   "video": "vid0186.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 26.2,
+   "drops": [
+    {
+     "score": 0.9741,
+     "release": 19.1,
+     "owner": "person"
+    },
+    {
+     "score": 0.9707,
+     "release": 25.4,
+     "owner": "person"
+    },
+    {
+     "score": 0.9493,
+     "release": 14.0,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9301,
+     "release": 24.2,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 4,
+   "seconds": 7.8
+  },
+  {
+   "video": "vid0191.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 15.2,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 5.2
+  },
+  {
+   "video": "vid0196.mp4",
+   "label": 1,
+   "event_time": 14.0,
+   "duration": 61.1,
+   "drops": [
+    {
+     "score": 0.9916,
+     "release": 59.6,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9804,
+     "release": 23.3,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9773,
+     "release": 55.7,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9741,
+     "release": 59.7,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 4,
+   "seconds": 19.4
+  },
+  {
+   "video": "vid0200.mp4",
+   "label": 1,
+   "event_time": 5.0,
+   "duration": 28.9,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 9.0
+  },
+  {
+   "video": "vid0210.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 27.3,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 7.0
+  },
+  {
+   "video": "vid0217.mp4",
+   "label": 1,
+   "event_time": 5.0,
+   "duration": 9.2,
+   "drops": [
+    {
+     "score": 0.993,
+     "release": 2.3,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9614,
+     "release": 2.3,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 2,
+   "seconds": 2.7
+  },
+  {
+   "video": "vid0237.mp4",
+   "label": 1,
+   "event_time": 4.0,
+   "duration": 7.1,
+   "drops": [
+    {
+     "score": 0.959,
+     "release": 6.6,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 2.3
+  },
+  {
+   "video": "vid0239.mp4",
+   "label": 1,
+   "event_time": 1.0,
+   "duration": 5.5,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 2.2
+  },
+  {
+   "video": "vid0246.mp4",
+   "label": 1,
+   "event_time": 4.0,
+   "duration": 35.6,
+   "drops": [
+    {
+     "score": 0.994,
+     "release": 20.12,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 8.9
+  },
+  {
+   "video": "vid0250.mp4",
+   "label": 1,
+   "event_time": 8.0,
+   "duration": 12.1,
+   "drops": [
+    {
+     "score": 0.9887,
+     "release": 7.0,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9514,
+     "release": 7.4,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 2,
+   "seconds": 4.1
+  },
+  {
+   "video": "vid0281.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 25.9,
+   "drops": [
+    {
+     "score": 0.9853,
+     "release": 22.4,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 7.3
+  },
+  {
+   "video": "vid0290.mp4",
+   "label": 1,
+   "event_time": 4.0,
+   "duration": 8.5,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 3.1
+  },
+  {
+   "video": "vid0300.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 39.8,
+   "drops": [
+    {
+     "score": 0.9982,
+     "release": 17.2,
+     "owner": "person"
+    },
+    {
+     "score": 0.9964,
+     "release": 29.1,
+     "owner": "person"
+    },
+    {
+     "score": 0.9962,
+     "release": 5.3,
+     "owner": "person"
+    },
+    {
+     "score": 0.9962,
+     "release": 34.8,
+     "owner": "person"
+    },
+    {
+     "score": 0.9945,
+     "release": 0.9,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 5,
+   "seconds": 11.2
+  },
+  {
+   "video": "vid0301.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 12.3,
+   "drops": [
+    {
+     "score": 0.9978,
+     "release": 9.81,
+     "owner": "person"
+    },
+    {
+     "score": 0.9945,
+     "release": 2.1,
+     "owner": "person"
+    },
+    {
+     "score": 0.9904,
+     "release": 7.51,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 3,
+   "seconds": 4.5
+  },
+  {
+   "video": "vid0312.mp4",
+   "label": 1,
+   "event_time": 18.0,
+   "duration": 69.5,
+   "drops": [
+    {
+     "score": 0.9886,
+     "release": 3.0,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9569,
+     "release": 67.8,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 2,
+   "seconds": 29.7
+  },
+  {
+   "video": "vid0316.mp4",
+   "label": 1,
+   "event_time": 6.0,
+   "duration": 7.6,
+   "drops": [
+    {
+     "score": 0.9916,
+     "release": 2.12,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9614,
+     "release": 3.0,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 2,
+   "seconds": 2.6
+  },
+  {
+   "video": "vid0323.mp4",
+   "label": 1,
+   "event_time": 4.0,
+   "duration": 9.2,
+   "drops": [
+    {
+     "score": 0.9943,
+     "release": 4.4,
+     "owner": "person"
+    },
+    {
+     "score": 0.9894,
+     "release": 0.2,
+     "owner": "person"
+    },
+    {
+     "score": 0.9681,
+     "release": 0.8,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9589,
+     "release": 0.1,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 4,
+   "seconds": 3.1
+  },
+  {
+   "video": "vid0325.mp4",
+   "label": 1,
+   "event_time": 1.0,
+   "duration": 6.0,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 2.3
+  },
+  {
+   "video": "vid0329.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 55.5,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 17.1
+  },
+  {
+   "video": "vid0331.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 44.0,
+   "drops": [
+    {
+     "score": 0.9798,
+     "release": 41.2,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9744,
+     "release": 34.2,
+     "owner": "person"
+    },
+    {
+     "score": 0.9602,
+     "release": 26.3,
+     "owner": "person"
+    },
+    {
+     "score": 0.9587,
+     "release": 25.2,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9572,
+     "release": 38.3,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 11,
+   "seconds": 14.2
+  },
+  {
+   "video": "vid0339.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 52.4,
+   "drops": [
+    {
+     "score": 0.973,
+     "release": 46.2,
+     "owner": "person"
+    },
+    {
+     "score": 0.9405,
+     "release": 41.9,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9158,
+     "release": 30.5,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 3,
+   "seconds": 16.0
+  },
+  {
+   "video": "vid0343.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 40.5,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 10.2
+  },
+  {
+   "video": "vid0346.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 10.7,
+   "drops": [
+    {
+     "score": 0.9986,
+     "release": 3.2,
+     "owner": "person"
+    },
+    {
+     "score": 0.9982,
+     "release": 7.7,
+     "owner": "person"
+    },
+    {
+     "score": 0.9973,
+     "release": 1.1,
+     "owner": "person"
+    },
+    {
+     "score": 0.9968,
+     "release": 8.2,
+     "owner": "person"
+    },
+    {
+     "score": 0.9949,
+     "release": 8.9,
+     "owner": "moving"
+    }
+   ],
+   "n_drops": 6,
+   "seconds": 3.7
+  },
+  {
+   "video": "vid0362.mp4",
+   "label": 1,
+   "event_time": 7.0,
+   "duration": 12.6,
+   "drops": [
+    {
+     "score": 0.9923,
+     "release": 8.11,
+     "owner": "moving"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 3.5
+  },
+  {
+   "video": "vid0363.mp4",
+   "label": 1,
+   "event_time": 12.0,
+   "duration": 17.2,
+   "drops": [
+    {
+     "score": 0.9933,
+     "release": 12.6,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9731,
+     "release": 16.4,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 2,
+   "seconds": 5.5
+  },
+  {
+   "video": "vid0367.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 27.9,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 8.6
+  },
+  {
+   "video": "vid0378.mp4",
+   "label": 1,
+   "event_time": 5.0,
+   "duration": 65.9,
+   "drops": [
+    {
+     "score": 0.9946,
+     "release": 3.5,
+     "owner": "person"
+    },
+    {
+     "score": 0.9805,
+     "release": 19.4,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 2,
+   "seconds": 22.0
+  },
+  {
+   "video": "vid0381.mp4",
+   "label": 1,
+   "event_time": 24.0,
+   "duration": 45.2,
+   "drops": [
+    {
+     "score": 0.9952,
+     "release": 32.0,
+     "owner": "person"
+    },
+    {
+     "score": 0.9865,
+     "release": 11.33,
+     "owner": "person"
+    },
+    {
+     "score": 0.9767,
+     "release": 37.5,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9752,
+     "release": 41.25,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 4,
+   "seconds": 13.5
+  },
+  {
+   "video": "vid0382.mp4",
+   "label": 1,
+   "event_time": 3.0,
+   "duration": 19.3,
+   "drops": [
+    {
+     "score": 0.9884,
+     "release": 16.7,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9806,
+     "release": 16.1,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9369,
+     "release": 13.4,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 3,
+   "seconds": 5.9
+  },
+  {
+   "video": "vid0392.mp4",
+   "label": 1,
+   "event_time": 2.0,
+   "duration": 8.9,
+   "drops": [
+    {
+     "score": 0.9959,
+     "release": 2.4,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9912,
+     "release": 3.8,
+     "owner": "moving"
+    },
+    {
+     "score": 0.9909,
+     "release": 4.92,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9889,
+     "release": 1.4,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9875,
+     "release": 3.8,
+     "owner": "moving"
+    }
+   ],
+   "n_drops": 17,
+   "seconds": 3.2
+  },
+  {
+   "video": "vid0403.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 35.2,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 9.5
+  },
+  {
+   "video": "vid0409.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 13.9,
+   "drops": [
+    {
+     "score": 0.9957,
+     "release": 9.3,
+     "owner": "person"
+    },
+    {
+     "score": 0.9949,
+     "release": 1.3,
+     "owner": "person"
+    },
+    {
+     "score": 0.9944,
+     "release": 5.5,
+     "owner": "person"
+    },
+    {
+     "score": 0.9827,
+     "release": 6.3,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 4,
+   "seconds": 4.6
+  },
+  {
+   "video": "vid0411.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 63.1,
+   "drops": [
+    {
+     "score": 0.9954,
+     "release": 42.8,
+     "owner": "person"
+    },
+    {
+     "score": 0.9906,
+     "release": 59.0,
+     "owner": "person"
+    },
+    {
+     "score": 0.9894,
+     "release": 61.8,
+     "owner": "person"
+    },
+    {
+     "score": 0.9883,
+     "release": 62.1,
+     "owner": "person"
+    },
+    {
+     "score": 0.9879,
+     "release": 42.9,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 7,
+   "seconds": 18.5
+  },
+  {
+   "video": "vid0419.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 36.8,
+   "drops": [
+    {
+     "score": 0.998,
+     "release": 3.1,
+     "owner": "person"
+    },
+    {
+     "score": 0.9936,
+     "release": 36.4,
+     "owner": "person"
+    },
+    {
+     "score": 0.9932,
+     "release": 34.0,
+     "owner": "person"
+    },
+    {
+     "score": 0.9869,
+     "release": 36.1,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 4,
+   "seconds": 10.5
+  },
+  {
+   "video": "vid0428.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 23.8,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 6.8
+  },
+  {
+   "video": "vid0436.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 21.3,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 7.1
+  },
+  {
+   "video": "vid0441.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 41.9,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 11.1
+  },
+  {
+   "video": "vid0452.mp4",
+   "label": 1,
+   "event_time": 13.0,
+   "duration": 26.4,
+   "drops": [
+    {
+     "score": 0.9794,
+     "release": 18.31,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9704,
+     "release": 22.61,
+     "owner": "person"
+    }
+   ],
+   "n_drops": 2,
+   "seconds": 7.6
+  },
+  {
+   "video": "vid0464.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 21.1,
+   "drops": [
+    {
+     "score": 0.9878,
+     "release": 10.21,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 7.1
+  },
+  {
+   "video": "vid0467.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 39.9,
+   "drops": [
+    {
+     "score": 0.9908,
+     "release": 20.22,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 1,
+   "seconds": 13.0
+  },
+  {
+   "video": "vid0481.mp4",
+   "label": 1,
+   "event_time": 17.0,
+   "duration": 14.0,
+   "drops": [
+    {
+     "score": 0.9966,
+     "release": 2.71,
+     "owner": "person"
+    },
+    {
+     "score": 0.9951,
+     "release": 11.14,
+     "owner": "vehicle"
+    },
+    {
+     "score": 0.9831,
+     "release": 1.5,
+     "owner": "vehicle"
+    }
+   ],
+   "n_drops": 3,
+   "seconds": 4.0
+  },
+  {
+   "video": "vid0489.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 6.5,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 2.7
+  },
+  {
+   "video": "vid0490.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 58.0,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 17.9
+  },
+  {
+   "video": "vid0491.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 27.3,
+   "drops": [],
+   "n_drops": 0,
+   "seconds": 8.7
+  }
+ ]
+}

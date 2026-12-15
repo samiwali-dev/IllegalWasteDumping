@@ -1,0 +1,1604 @@
+[
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0005_00.jpg",
+    "video_id": "vid0005.mp4",
+    "frame_index": 0,
+    "seconds": 0.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.5440855026245117,
+        0.1218426451086998,
+        0.5853660702705383,
+        0.3182741105556488
+      ]
+    ],
+    "scores": [
+      0.3551165759563446
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0005_01.jpg",
+    "video_id": "vid0005.mp4",
+    "frame_index": 47,
+    "seconds": 1.568,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.5441418290138245,
+        0.12178709357976913,
+        0.5870916843414307,
+        0.3210539221763611
+      ]
+    ],
+    "scores": [
+      0.33393749594688416
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0005_02.jpg",
+    "video_id": "vid0005.mp4",
+    "frame_index": 95,
+    "seconds": 3.17,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.5224378705024719,
+        0.12854576110839844,
+        0.5769317746162415,
+        0.3262004554271698
+      ]
+    ],
+    "scores": [
+      0.3742385506629944
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0005_03.jpg",
+    "video_id": "vid0005.mp4",
+    "frame_index": 142,
+    "seconds": 4.738,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.4565177261829376,
+        0.12203606218099594,
+        0.5153361558914185,
+        0.3368501663208008
+      ]
+    ],
+    "scores": [
+      0.33711209893226624
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0005_04.jpg",
+    "video_id": "vid0005.mp4",
+    "frame_index": 189,
+    "seconds": 6.306,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0005_05.jpg",
+    "video_id": "vid0005.mp4",
+    "frame_index": 237,
+    "seconds": 7.908,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.5010141134262085,
+        0.12770406901836395,
+        0.5492591857910156,
+        0.3455616533756256
+      ]
+    ],
+    "scores": [
+      0.3693717420101166
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0005_06.jpg",
+    "video_id": "vid0005.mp4",
+    "frame_index": 284,
+    "seconds": 9.476,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.5693432688713074,
+        0.13411106169223785,
+        0.6227665543556213,
+        0.3617747724056244
+      ]
+    ],
+    "scores": [
+      0.33418816328048706
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0005_07.jpg",
+    "video_id": "vid0005.mp4",
+    "frame_index": 332,
+    "seconds": 11.078,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.596953272819519,
+        0.13653293251991272,
+        0.6486034989356995,
+        0.36544010043144226
+      ]
+    ],
+    "scores": [
+      0.44202932715415955
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0005_08.jpg",
+    "video_id": "vid0005.mp4",
+    "frame_index": 379,
+    "seconds": 12.646,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.21298456192016602,
+        0.07843908667564392,
+        0.25960007309913635,
+        0.2479325234889984
+      ]
+    ],
+    "scores": [
+      0.2631900906562805
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0005_09.jpg",
+    "video_id": "vid0005.mp4",
+    "frame_index": 426,
+    "seconds": 14.214,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.23219160735607147,
+        0.09159838408231735,
+        0.2883872985839844,
+        0.37905266880989075
+      ]
+    ],
+    "scores": [
+      0.32252001762390137
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0005_10.jpg",
+    "video_id": "vid0005.mp4",
+    "frame_index": 474,
+    "seconds": 15.816,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.43022841215133667,
+        0.1277775913476944,
+        0.5082244873046875,
+        0.3071160912513733
+      ]
+    ],
+    "scores": [
+      0.3772093653678894
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0005_11.jpg",
+    "video_id": "vid0005.mp4",
+    "frame_index": 521,
+    "seconds": 17.384,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.3602066934108734,
+        0.12318795174360275,
+        0.43127402663230896,
+        0.3010597229003906
+      ]
+    ],
+    "scores": [
+      0.2990175485610962
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0012_00.jpg",
+    "video_id": "vid0012.mp4",
+    "frame_index": 0,
+    "seconds": 0.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0012_01.jpg",
+    "video_id": "vid0012.mp4",
+    "frame_index": 85,
+    "seconds": 1.418,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0012_02.jpg",
+    "video_id": "vid0012.mp4",
+    "frame_index": 170,
+    "seconds": 2.836,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0012_03.jpg",
+    "video_id": "vid0012.mp4",
+    "frame_index": 255,
+    "seconds": 4.254,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0012_04.jpg",
+    "video_id": "vid0012.mp4",
+    "frame_index": 340,
+    "seconds": 5.672,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0012_05.jpg",
+    "video_id": "vid0012.mp4",
+    "frame_index": 425,
+    "seconds": 7.09,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0012_06.jpg",
+    "video_id": "vid0012.mp4",
+    "frame_index": 511,
+    "seconds": 8.525,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0012_07.jpg",
+    "video_id": "vid0012.mp4",
+    "frame_index": 596,
+    "seconds": 9.943,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0012_08.jpg",
+    "video_id": "vid0012.mp4",
+    "frame_index": 681,
+    "seconds": 11.361,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0012_09.jpg",
+    "video_id": "vid0012.mp4",
+    "frame_index": 766,
+    "seconds": 12.779,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0012_10.jpg",
+    "video_id": "vid0012.mp4",
+    "frame_index": 851,
+    "seconds": 14.198,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0012_11.jpg",
+    "video_id": "vid0012.mp4",
+    "frame_index": 936,
+    "seconds": 15.616,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0018_00.jpg",
+    "video_id": "vid0018.mp4",
+    "frame_index": 0,
+    "seconds": 0.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0018_01.jpg",
+    "video_id": "vid0018.mp4",
+    "frame_index": 83,
+    "seconds": 2.769,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0018_02.jpg",
+    "video_id": "vid0018.mp4",
+    "frame_index": 166,
+    "seconds": 5.539,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0018_03.jpg",
+    "video_id": "vid0018.mp4",
+    "frame_index": 249,
+    "seconds": 8.308,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0018_04.jpg",
+    "video_id": "vid0018.mp4",
+    "frame_index": 332,
+    "seconds": 11.078,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0018_05.jpg",
+    "video_id": "vid0018.mp4",
+    "frame_index": 415,
+    "seconds": 13.847,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.00044171808985993266,
+        0.0,
+        0.0663413405418396,
+        0.28663912415504456
+      ]
+    ],
+    "scores": [
+      0.28814011812210083
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0018_06.jpg",
+    "video_id": "vid0018.mp4",
+    "frame_index": 498,
+    "seconds": 16.617,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.0,
+        0.0,
+        0.06566010415554047,
+        0.28707030415534973
+      ]
+    ],
+    "scores": [
+      0.3309578597545624
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0018_07.jpg",
+    "video_id": "vid0018.mp4",
+    "frame_index": 581,
+    "seconds": 19.386,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.0,
+        0.0,
+        0.06591930240392685,
+        0.2854461073875427
+      ]
+    ],
+    "scores": [
+      0.3987319767475128
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0018_08.jpg",
+    "video_id": "vid0018.mp4",
+    "frame_index": 664,
+    "seconds": 22.155,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.0,
+        0.0,
+        0.06462664902210236,
+        0.26980361342430115
+      ]
+    ],
+    "scores": [
+      0.37107205390930176
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0018_09.jpg",
+    "video_id": "vid0018.mp4",
+    "frame_index": 747,
+    "seconds": 24.925,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.0,
+        0.0,
+        0.06625425815582275,
+        0.27620014548301697
+      ]
+    ],
+    "scores": [
+      0.48458340764045715
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0018_10.jpg",
+    "video_id": "vid0018.mp4",
+    "frame_index": 830,
+    "seconds": 27.694,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.00030179618624970317,
+        0.0,
+        0.06533656269311905,
+        0.31365805864334106
+      ]
+    ],
+    "scores": [
+      0.4124711751937866
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0018_11.jpg",
+    "video_id": "vid0018.mp4",
+    "frame_index": 913,
+    "seconds": 30.464,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [
+      [
+        0.0007312297821044922,
+        0.0,
+        0.06664726883172989,
+        0.32162466645240784
+      ]
+    ],
+    "scores": [
+      0.49202436208724976
+    ]
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0021_00.jpg",
+    "video_id": "vid0021.mp4",
+    "frame_index": 0,
+    "seconds": 0.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0021_01.jpg",
+    "video_id": "vid0021.mp4",
+    "frame_index": 47,
+    "seconds": 1.568,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0021_02.jpg",
+    "video_id": "vid0021.mp4",
+    "frame_index": 93,
+    "seconds": 3.103,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0021_03.jpg",
+    "video_id": "vid0021.mp4",
+    "frame_index": 140,
+    "seconds": 4.671,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0021_04.jpg",
+    "video_id": "vid0021.mp4",
+    "frame_index": 187,
+    "seconds": 6.24,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0021_05.jpg",
+    "video_id": "vid0021.mp4",
+    "frame_index": 233,
+    "seconds": 7.774,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0021_06.jpg",
+    "video_id": "vid0021.mp4",
+    "frame_index": 280,
+    "seconds": 9.343,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0021_07.jpg",
+    "video_id": "vid0021.mp4",
+    "frame_index": 326,
+    "seconds": 10.878,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0021_08.jpg",
+    "video_id": "vid0021.mp4",
+    "frame_index": 373,
+    "seconds": 12.446,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0021_09.jpg",
+    "video_id": "vid0021.mp4",
+    "frame_index": 420,
+    "seconds": 14.014,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0021_10.jpg",
+    "video_id": "vid0021.mp4",
+    "frame_index": 466,
+    "seconds": 15.549,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0021_11.jpg",
+    "video_id": "vid0021.mp4",
+    "frame_index": 513,
+    "seconds": 17.117,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0023_00.jpg",
+    "video_id": "vid0023.mp4",
+    "frame_index": 0,
+    "seconds": 0.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0023_01.jpg",
+    "video_id": "vid0023.mp4",
+    "frame_index": 39,
+    "seconds": 1.3,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0023_02.jpg",
+    "video_id": "vid0023.mp4",
+    "frame_index": 77,
+    "seconds": 2.567,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0023_03.jpg",
+    "video_id": "vid0023.mp4",
+    "frame_index": 116,
+    "seconds": 3.867,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0023_04.jpg",
+    "video_id": "vid0023.mp4",
+    "frame_index": 155,
+    "seconds": 5.167,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0023_05.jpg",
+    "video_id": "vid0023.mp4",
+    "frame_index": 193,
+    "seconds": 6.433,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0023_06.jpg",
+    "video_id": "vid0023.mp4",
+    "frame_index": 232,
+    "seconds": 7.733,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0023_07.jpg",
+    "video_id": "vid0023.mp4",
+    "frame_index": 270,
+    "seconds": 9.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0023_08.jpg",
+    "video_id": "vid0023.mp4",
+    "frame_index": 309,
+    "seconds": 10.3,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0023_09.jpg",
+    "video_id": "vid0023.mp4",
+    "frame_index": 348,
+    "seconds": 11.6,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0023_10.jpg",
+    "video_id": "vid0023.mp4",
+    "frame_index": 386,
+    "seconds": 12.867,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0023_11.jpg",
+    "video_id": "vid0023.mp4",
+    "frame_index": 425,
+    "seconds": 14.167,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0038_00.jpg",
+    "video_id": "vid0038.mp4",
+    "frame_index": 0,
+    "seconds": 0.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0038_01.jpg",
+    "video_id": "vid0038.mp4",
+    "frame_index": 177,
+    "seconds": 3.54,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0038_02.jpg",
+    "video_id": "vid0038.mp4",
+    "frame_index": 354,
+    "seconds": 7.08,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0038_03.jpg",
+    "video_id": "vid0038.mp4",
+    "frame_index": 532,
+    "seconds": 10.64,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0038_04.jpg",
+    "video_id": "vid0038.mp4",
+    "frame_index": 709,
+    "seconds": 14.18,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0038_05.jpg",
+    "video_id": "vid0038.mp4",
+    "frame_index": 886,
+    "seconds": 17.72,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0038_06.jpg",
+    "video_id": "vid0038.mp4",
+    "frame_index": 1063,
+    "seconds": 21.26,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0038_07.jpg",
+    "video_id": "vid0038.mp4",
+    "frame_index": 1240,
+    "seconds": 24.8,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0038_08.jpg",
+    "video_id": "vid0038.mp4",
+    "frame_index": 1417,
+    "seconds": 28.34,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0038_09.jpg",
+    "video_id": "vid0038.mp4",
+    "frame_index": 1595,
+    "seconds": 31.9,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0038_10.jpg",
+    "video_id": "vid0038.mp4",
+    "frame_index": 1772,
+    "seconds": 35.44,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0038_11.jpg",
+    "video_id": "vid0038.mp4",
+    "frame_index": 1949,
+    "seconds": 38.98,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0040_00.jpg",
+    "video_id": "vid0040.mp4",
+    "frame_index": 0,
+    "seconds": 0.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0040_01.jpg",
+    "video_id": "vid0040.mp4",
+    "frame_index": 33,
+    "seconds": 1.32,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0040_02.jpg",
+    "video_id": "vid0040.mp4",
+    "frame_index": 65,
+    "seconds": 2.6,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0040_03.jpg",
+    "video_id": "vid0040.mp4",
+    "frame_index": 98,
+    "seconds": 3.92,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0040_04.jpg",
+    "video_id": "vid0040.mp4",
+    "frame_index": 131,
+    "seconds": 5.24,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0040_05.jpg",
+    "video_id": "vid0040.mp4",
+    "frame_index": 164,
+    "seconds": 6.56,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0040_06.jpg",
+    "video_id": "vid0040.mp4",
+    "frame_index": 196,
+    "seconds": 7.84,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0040_07.jpg",
+    "video_id": "vid0040.mp4",
+    "frame_index": 229,
+    "seconds": 9.16,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0040_08.jpg",
+    "video_id": "vid0040.mp4",
+    "frame_index": 262,
+    "seconds": 10.48,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0040_09.jpg",
+    "video_id": "vid0040.mp4",
+    "frame_index": 295,
+    "seconds": 11.8,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0040_10.jpg",
+    "video_id": "vid0040.mp4",
+    "frame_index": 327,
+    "seconds": 13.08,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0040_11.jpg",
+    "video_id": "vid0040.mp4",
+    "frame_index": 360,
+    "seconds": 14.4,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0043_00.jpg",
+    "video_id": "vid0043.mp4",
+    "frame_index": 0,
+    "seconds": 0.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0043_01.jpg",
+    "video_id": "vid0043.mp4",
+    "frame_index": 83,
+    "seconds": 2.767,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0043_02.jpg",
+    "video_id": "vid0043.mp4",
+    "frame_index": 167,
+    "seconds": 5.567,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0043_03.jpg",
+    "video_id": "vid0043.mp4",
+    "frame_index": 250,
+    "seconds": 8.333,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0043_04.jpg",
+    "video_id": "vid0043.mp4",
+    "frame_index": 334,
+    "seconds": 11.133,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0043_05.jpg",
+    "video_id": "vid0043.mp4",
+    "frame_index": 417,
+    "seconds": 13.9,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0043_06.jpg",
+    "video_id": "vid0043.mp4",
+    "frame_index": 501,
+    "seconds": 16.7,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0043_07.jpg",
+    "video_id": "vid0043.mp4",
+    "frame_index": 584,
+    "seconds": 19.467,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0043_08.jpg",
+    "video_id": "vid0043.mp4",
+    "frame_index": 668,
+    "seconds": 22.267,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0043_09.jpg",
+    "video_id": "vid0043.mp4",
+    "frame_index": 751,
+    "seconds": 25.033,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0043_10.jpg",
+    "video_id": "vid0043.mp4",
+    "frame_index": 835,
+    "seconds": 27.833,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0043_11.jpg",
+    "video_id": "vid0043.mp4",
+    "frame_index": 918,
+    "seconds": 30.6,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0044_00.jpg",
+    "video_id": "vid0044.mp4",
+    "frame_index": 0,
+    "seconds": 0.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0044_01.jpg",
+    "video_id": "vid0044.mp4",
+    "frame_index": 18,
+    "seconds": 0.72,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0044_02.jpg",
+    "video_id": "vid0044.mp4",
+    "frame_index": 36,
+    "seconds": 1.44,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0044_03.jpg",
+    "video_id": "vid0044.mp4",
+    "frame_index": 53,
+    "seconds": 2.12,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0044_04.jpg",
+    "video_id": "vid0044.mp4",
+    "frame_index": 71,
+    "seconds": 2.84,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0044_05.jpg",
+    "video_id": "vid0044.mp4",
+    "frame_index": 89,
+    "seconds": 3.56,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0044_06.jpg",
+    "video_id": "vid0044.mp4",
+    "frame_index": 107,
+    "seconds": 4.28,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0044_07.jpg",
+    "video_id": "vid0044.mp4",
+    "frame_index": 125,
+    "seconds": 5.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0044_08.jpg",
+    "video_id": "vid0044.mp4",
+    "frame_index": 143,
+    "seconds": 5.72,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0044_09.jpg",
+    "video_id": "vid0044.mp4",
+    "frame_index": 160,
+    "seconds": 6.4,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0044_10.jpg",
+    "video_id": "vid0044.mp4",
+    "frame_index": 178,
+    "seconds": 7.12,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0044_11.jpg",
+    "video_id": "vid0044.mp4",
+    "frame_index": 196,
+    "seconds": 7.84,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0069_00.jpg",
+    "video_id": "vid0069.mp4",
+    "frame_index": 0,
+    "seconds": 0.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0069_01.jpg",
+    "video_id": "vid0069.mp4",
+    "frame_index": 21,
+    "seconds": 0.7,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0069_02.jpg",
+    "video_id": "vid0069.mp4",
+    "frame_index": 42,
+    "seconds": 1.4,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0069_03.jpg",
+    "video_id": "vid0069.mp4",
+    "frame_index": 63,
+    "seconds": 2.1,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0069_04.jpg",
+    "video_id": "vid0069.mp4",
+    "frame_index": 84,
+    "seconds": 2.8,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0069_05.jpg",
+    "video_id": "vid0069.mp4",
+    "frame_index": 105,
+    "seconds": 3.5,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0069_06.jpg",
+    "video_id": "vid0069.mp4",
+    "frame_index": 125,
+    "seconds": 4.167,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0069_07.jpg",
+    "video_id": "vid0069.mp4",
+    "frame_index": 146,
+    "seconds": 4.867,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0069_08.jpg",
+    "video_id": "vid0069.mp4",
+    "frame_index": 167,
+    "seconds": 5.567,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0069_09.jpg",
+    "video_id": "vid0069.mp4",
+    "frame_index": 188,
+    "seconds": 6.267,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0069_10.jpg",
+    "video_id": "vid0069.mp4",
+    "frame_index": 209,
+    "seconds": 6.967,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0069_11.jpg",
+    "video_id": "vid0069.mp4",
+    "frame_index": 230,
+    "seconds": 7.667,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0075_00.jpg",
+    "video_id": "vid0075.mp4",
+    "frame_index": 0,
+    "seconds": 0.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0075_01.jpg",
+    "video_id": "vid0075.mp4",
+    "frame_index": 110,
+    "seconds": 3.667,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0075_02.jpg",
+    "video_id": "vid0075.mp4",
+    "frame_index": 220,
+    "seconds": 7.333,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0075_03.jpg",
+    "video_id": "vid0075.mp4",
+    "frame_index": 329,
+    "seconds": 10.967,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0075_04.jpg",
+    "video_id": "vid0075.mp4",
+    "frame_index": 439,
+    "seconds": 14.633,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0075_05.jpg",
+    "video_id": "vid0075.mp4",
+    "frame_index": 549,
+    "seconds": 18.3,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0075_06.jpg",
+    "video_id": "vid0075.mp4",
+    "frame_index": 659,
+    "seconds": 21.967,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0075_07.jpg",
+    "video_id": "vid0075.mp4",
+    "frame_index": 769,
+    "seconds": 25.633,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0075_08.jpg",
+    "video_id": "vid0075.mp4",
+    "frame_index": 879,
+    "seconds": 29.3,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0075_09.jpg",
+    "video_id": "vid0075.mp4",
+    "frame_index": 988,
+    "seconds": 32.933,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0075_10.jpg",
+    "video_id": "vid0075.mp4",
+    "frame_index": 1098,
+    "seconds": 36.6,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0075_11.jpg",
+    "video_id": "vid0075.mp4",
+    "frame_index": 1208,
+    "seconds": 40.267,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0084_00.jpg",
+    "video_id": "vid0084.mp4",
+    "frame_index": 0,
+    "seconds": 0.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0084_01.jpg",
+    "video_id": "vid0084.mp4",
+    "frame_index": 16,
+    "seconds": 0.8,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0084_02.jpg",
+    "video_id": "vid0084.mp4",
+    "frame_index": 32,
+    "seconds": 1.6,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0084_03.jpg",
+    "video_id": "vid0084.mp4",
+    "frame_index": 48,
+    "seconds": 2.4,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0084_04.jpg",
+    "video_id": "vid0084.mp4",
+    "frame_index": 64,
+    "seconds": 3.2,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0084_05.jpg",
+    "video_id": "vid0084.mp4",
+    "frame_index": 80,
+    "seconds": 4.0,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0084_06.jpg",
+    "video_id": "vid0084.mp4",
+    "frame_index": 95,
+    "seconds": 4.75,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0084_07.jpg",
+    "video_id": "vid0084.mp4",
+    "frame_index": 111,
+    "seconds": 5.55,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0084_08.jpg",
+    "video_id": "vid0084.mp4",
+    "frame_index": 127,
+    "seconds": 6.35,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0084_09.jpg",
+    "video_id": "vid0084.mp4",
+    "frame_index": 143,
+    "seconds": 7.15,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0084_10.jpg",
+    "video_id": "vid0084.mp4",
+    "frame_index": 159,
+    "seconds": 7.95,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  },
+  {
+    "file": "/Users/pc/Documents/\u0645\u0642\u062f\u0645\u0629 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a/IllegalWasteDumping/datasets/litter_objects_v1/video_checks/vid0084_11.jpg",
+    "video_id": "vid0084.mp4",
+    "frame_index": 175,
+    "seconds": 8.75,
+    "split": "official_test",
+    "use": "qualitative object review only; video action label is not an object-box annotation",
+    "boxes": [],
+    "scores": []
+  }
+]

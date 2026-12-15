@@ -1,0 +1,267 @@
+{
+ "weights_source": "default_weights",
+ "measured": {
+  "videos": 35,
+  "hit_at_1": 0.4,
+  "hit_at_3": 0.6,
+  "no_candidate": 0,
+  "time_error_median_s": 1.18,
+  "time_within_1s": 0.457
+ },
+ "skipped_no_visible_box": [
+  "vid0056.mp4",
+  "vid0217.mp4",
+  "vid0237.mp4",
+  "vid0362.mp4",
+  "vid0382.mp4"
+ ],
+ "rows": [
+  {
+   "video": "vid0004.mp4",
+   "tracks": 9,
+   "hit1": false,
+   "hit3": false,
+   "dt": 4.5
+  },
+  {
+   "video": "vid0008.mp4",
+   "tracks": 19,
+   "hit1": false,
+   "hit3": false,
+   "dt": 0.16
+  },
+  {
+   "video": "vid0020.mp4",
+   "tracks": 7,
+   "hit1": false,
+   "hit3": false,
+   "dt": 0.57
+  },
+  {
+   "video": "vid0032.mp4",
+   "tracks": 4,
+   "hit1": true,
+   "hit3": true,
+   "dt": 0.91
+  },
+  {
+   "video": "vid0071.mp4",
+   "tracks": 13,
+   "hit1": false,
+   "hit3": false,
+   "dt": 32.03
+  },
+  {
+   "video": "vid0081.mp4",
+   "tracks": 10,
+   "hit1": false,
+   "hit3": false,
+   "dt": 0.2
+  },
+  {
+   "video": "vid0087.mp4",
+   "tracks": 5,
+   "hit1": true,
+   "hit3": true,
+   "dt": 0.2
+  },
+  {
+   "video": "vid0095.mp4",
+   "tracks": 172,
+   "hit1": false,
+   "hit3": false,
+   "dt": 1.18
+  },
+  {
+   "video": "vid0096.mp4",
+   "tracks": 6,
+   "hit1": true,
+   "hit3": true,
+   "dt": 0.41
+  },
+  {
+   "video": "vid0107.mp4",
+   "tracks": 7,
+   "hit1": true,
+   "hit3": true,
+   "dt": 1.82
+  },
+  {
+   "video": "vid0113.mp4",
+   "tracks": 7,
+   "hit1": true,
+   "hit3": true,
+   "dt": 0.64
+  },
+  {
+   "video": "vid0128.mp4",
+   "tracks": 14,
+   "hit1": false,
+   "hit3": true,
+   "dt": 1.7
+  },
+  {
+   "video": "vid0133.mp4",
+   "tracks": 36,
+   "hit1": true,
+   "hit3": true,
+   "dt": 0.4
+  },
+  {
+   "video": "vid0139.mp4",
+   "tracks": 23,
+   "hit1": false,
+   "hit3": false,
+   "dt": 1.28
+  },
+  {
+   "video": "vid0146.mp4",
+   "tracks": 10,
+   "hit1": false,
+   "hit3": false,
+   "dt": 13.68
+  },
+  {
+   "video": "vid0164.mp4",
+   "tracks": 38,
+   "hit1": false,
+   "hit3": true,
+   "dt": 5.08
+  },
+  {
+   "video": "vid0178.mp4",
+   "tracks": 10,
+   "hit1": true,
+   "hit3": true,
+   "dt": 1.6
+  },
+  {
+   "video": "vid0183.mp4",
+   "tracks": 11,
+   "hit1": false,
+   "hit3": false,
+   "dt": 5.19
+  },
+  {
+   "video": "vid0185.mp4",
+   "tracks": 12,
+   "hit1": false,
+   "hit3": false,
+   "dt": 10.78
+  },
+  {
+   "video": "vid0196.mp4",
+   "tracks": 18,
+   "hit1": false,
+   "hit3": false,
+   "dt": 36.0
+  },
+  {
+   "video": "vid0200.mp4",
+   "tracks": 10,
+   "hit1": true,
+   "hit3": true,
+   "dt": 6.7
+  },
+  {
+   "video": "vid0239.mp4",
+   "tracks": 41,
+   "hit1": false,
+   "hit3": false,
+   "dt": 0.2
+  },
+  {
+   "video": "vid0246.mp4",
+   "tracks": 34,
+   "hit1": true,
+   "hit3": true,
+   "dt": 16.64
+  },
+  {
+   "video": "vid0250.mp4",
+   "tracks": 25,
+   "hit1": false,
+   "hit3": false,
+   "dt": 0.9
+  },
+  {
+   "video": "vid0290.mp4",
+   "tracks": 11,
+   "hit1": false,
+   "hit3": true,
+   "dt": 0.5
+  },
+  {
+   "video": "vid0312.mp4",
+   "tracks": 6,
+   "hit1": true,
+   "hit3": true,
+   "dt": 16.7
+  },
+  {
+   "video": "vid0316.mp4",
+   "tracks": 9,
+   "hit1": false,
+   "hit3": true,
+   "dt": 3.0
+  },
+  {
+   "video": "vid0323.mp4",
+   "tracks": 14,
+   "hit1": false,
+   "hit3": true,
+   "dt": 0.4
+  },
+  {
+   "video": "vid0325.mp4",
+   "tracks": 4,
+   "hit1": false,
+   "hit3": true,
+   "dt": 0.68
+  },
+  {
+   "video": "vid0363.mp4",
+   "tracks": 24,
+   "hit1": true,
+   "hit3": true,
+   "dt": 0.48
+  },
+  {
+   "video": "vid0378.mp4",
+   "tracks": 12,
+   "hit1": true,
+   "hit3": true,
+   "dt": 0.6
+  },
+  {
+   "video": "vid0381.mp4",
+   "tracks": 10,
+   "hit1": true,
+   "hit3": true,
+   "dt": 1.09
+  },
+  {
+   "video": "vid0392.mp4",
+   "tracks": 12,
+   "hit1": false,
+   "hit3": true,
+   "dt": 1.0
+  },
+  {
+   "video": "vid0452.mp4",
+   "tracks": 24,
+   "hit1": true,
+   "hit3": true,
+   "dt": 1.84
+  },
+  {
+   "video": "vid0481.mp4",
+   "tracks": 46,
+   "hit1": false,
+   "hit3": false,
+   "dt": 2.04
+  }
+ ],
+ "protocol": "production locator, default weights (no trained model), on labelled VALIDATION videos with a visible box; no training; test unused. Labels made in the labelling page by the project (Claude and Codex), not by an outside annotator.",
+ "hit_rule": "a track hits if, at or after the labelled release, its box has IoU>=0.3 with a labelled box or either centre lies inside the other"
+}

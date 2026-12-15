@@ -1,0 +1,1495 @@
+{
+ "videos": 40,
+ "located": 40,
+ "release_within_2s": 0.55,
+ "release_median_error_s": 1.81,
+ "born_next_to_person": 0.35,
+ "born_next_to_vehicle": 0.475,
+ "owner_kinds": {
+  "person": 15,
+  "moving": 7,
+  "vehicle": 17,
+  "null": 1
+ },
+ "drops": 27,
+ "note": "Proxy measurements only (no object labels); release time is compared with the annotated event time.",
+ "rows": [
+  {
+   "video": "vid0004.mp4",
+   "event_time": 15.0,
+   "method": "default_weights",
+   "n_tracks": 16,
+   "person_near_event": false,
+   "release_time": 15.6,
+   "release_error_s": 0.6,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 13.53,
+   "score": 0.8474,
+   "box": [
+    1858.5,
+    498.0,
+    1892.1,
+    520.8
+   ],
+   "features": {
+    "near_birth": 0.0,
+    "actor_left": 0.0,
+    "static": 0.989,
+    "persist": 0.404,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.0,
+    "item_conf": 0.311,
+    "change": 0.0,
+    "peak_close": 0.787,
+    "log_area": 0.399
+   },
+   "owner": null,
+   "drop": false,
+   "kind": null
+  },
+  {
+   "video": "vid0008.mp4",
+   "event_time": 16.0,
+   "method": "default_weights",
+   "n_tracks": 25,
+   "person_near_event": true,
+   "release_time": 17.7,
+   "release_error_s": 1.7,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.0,
+   "score": 0.9789,
+   "box": [
+    360.0,
+    573.0,
+    396.0,
+    624.0
+   ],
+   "features": {
+    "near_birth": 0.6,
+    "actor_left": 1.0,
+    "static": 0.995,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.255,
+    "item_conf": 0.0,
+    "change": 0.618,
+    "peak_close": 0.507,
+    "log_area": 0.495
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.6
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0020.mp4",
+   "event_time": 2.0,
+   "method": "default_weights",
+   "n_tracks": 13,
+   "person_near_event": false,
+   "release_time": 1.6,
+   "release_error_s": 0.4,
+   "birth_actor": "moving",
+   "birth_gap_h": 0.0,
+   "score": 0.9952,
+   "box": [
+    561.0,
+    516.0,
+    597.0,
+    549.0
+   ],
+   "features": {
+    "near_birth": 0.8,
+    "actor_left": 1.0,
+    "static": 1.0,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.273,
+    "item_conf": 0.0,
+    "change": 1.0,
+    "peak_close": 0.887,
+    "log_area": 0.429
+   },
+   "owner": {
+    "kind": "moving",
+    "nearness": 0.8
+   },
+   "drop": true,
+   "kind": "littering"
+  },
+  {
+   "video": "vid0032.mp4",
+   "event_time": 8.0,
+   "method": "default_weights",
+   "n_tracks": 14,
+   "person_near_event": true,
+   "release_time": 8.91,
+   "release_error_s": 0.91,
+   "birth_actor": "person",
+   "birth_gap_h": 0.0,
+   "score": 0.9976,
+   "box": [
+    1689.0,
+    882.0,
+    1719.0,
+    924.0
+   ],
+   "features": {
+    "near_birth": 1.0,
+    "actor_left": 1.0,
+    "static": 1.0,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.051,
+    "item_conf": 0.0,
+    "change": 1.0,
+    "peak_close": 0.642,
+    "log_area": 0.446
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 1.0
+   },
+   "drop": true,
+   "kind": "littering"
+  },
+  {
+   "video": "vid0056.mp4",
+   "event_time": 4.0,
+   "method": "default_weights",
+   "n_tracks": 76,
+   "person_near_event": true,
+   "release_time": 2.55,
+   "release_error_s": 1.45,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.0,
+   "score": 0.9938,
+   "box": [
+    306.0,
+    274.0,
+    346.0,
+    316.0
+   ],
+   "features": {
+    "near_birth": 0.6,
+    "actor_left": 1.0,
+    "static": 0.871,
+    "persist": 0.924,
+    "late_birth": 1.0,
+    "inside_actor": 0.027,
+    "flat": 0.023,
+    "item_conf": 0.846,
+    "change": 0.465,
+    "peak_close": 0.347,
+    "log_area": 0.57
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.6
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0071.mp4",
+   "event_time": 2.0,
+   "method": "default_weights",
+   "n_tracks": 22,
+   "person_near_event": true,
+   "release_time": 12.01,
+   "release_error_s": 10.01,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.0,
+   "score": 0.9785,
+   "box": [
+    384.3,
+    346.9,
+    388.3,
+    368.3
+   ],
+   "features": {
+    "near_birth": 1.0,
+    "actor_left": 0.118,
+    "static": 0.83,
+    "persist": 0.966,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.0,
+    "item_conf": 0.0,
+    "change": 1.0,
+    "peak_close": 0.026,
+    "log_area": 0.342
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 1.0
+   },
+   "drop": false,
+   "kind": null
+  },
+  {
+   "video": "vid0081.mp4",
+   "event_time": 6.0,
+   "method": "default_weights",
+   "n_tracks": 33,
+   "person_near_event": false,
+   "release_time": 5.5,
+   "release_error_s": 0.5,
+   "birth_actor": "moving",
+   "birth_gap_h": 0.0,
+   "score": 0.9848,
+   "box": [
+    402.0,
+    657.0,
+    585.0,
+    927.0
+   ],
+   "features": {
+    "near_birth": 0.8,
+    "actor_left": 1.0,
+    "static": 0.974,
+    "persist": 0.394,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.355,
+    "item_conf": 0.0,
+    "change": 1.0,
+    "peak_close": 0.852,
+    "log_area": 0.845
+   },
+   "owner": {
+    "kind": "moving",
+    "nearness": 0.8
+   },
+   "drop": false,
+   "kind": null
+  },
+  {
+   "video": "vid0087.mp4",
+   "event_time": 1.0,
+   "method": "default_weights",
+   "n_tracks": 17,
+   "person_near_event": true,
+   "release_time": 1.4,
+   "release_error_s": 0.4,
+   "birth_actor": "moving",
+   "birth_gap_h": 0.0,
+   "score": 0.9845,
+   "box": [
+    1140.0,
+    756.0,
+    1272.0,
+    840.0
+   ],
+   "features": {
+    "near_birth": 0.8,
+    "actor_left": 1.0,
+    "static": 0.943,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.516,
+    "item_conf": 0.0,
+    "change": 0.633,
+    "peak_close": 0.812,
+    "log_area": 0.639
+   },
+   "owner": {
+    "kind": "moving",
+    "nearness": 0.8
+   },
+   "drop": true,
+   "kind": "littering"
+  },
+  {
+   "video": "vid0095.mp4",
+   "event_time": 4.0,
+   "method": "default_weights",
+   "n_tracks": 342,
+   "person_near_event": false,
+   "release_time": 8.0,
+   "release_error_s": 4.0,
+   "birth_actor": "moving",
+   "birth_gap_h": 0.0,
+   "score": 0.9857,
+   "box": [
+    678.0,
+    192.0,
+    718.0,
+    216.0
+   ],
+   "features": {
+    "near_birth": 0.8,
+    "actor_left": 1.0,
+    "static": 0.973,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.042,
+    "item_conf": 0.0,
+    "change": 0.495,
+    "peak_close": 0.193,
+    "log_area": 0.526
+   },
+   "owner": {
+    "kind": "moving",
+    "nearness": 0.8
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0096.mp4",
+   "event_time": 5.0,
+   "method": "default_weights",
+   "n_tracks": 7,
+   "person_near_event": true,
+   "release_time": 4.0,
+   "release_error_s": 1.0,
+   "birth_actor": "person",
+   "birth_gap_h": 0.13,
+   "score": 0.991,
+   "box": [
+    662.0,
+    254.0,
+    704.0,
+    320.0
+   ],
+   "features": {
+    "near_birth": 1.0,
+    "actor_left": 1.0,
+    "static": 0.22,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.216,
+    "flat": 0.063,
+    "item_conf": 0.367,
+    "change": 0.618,
+    "peak_close": 0.528,
+    "log_area": 0.537
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 1.0
+   },
+   "drop": false,
+   "kind": null
+  },
+  {
+   "video": "vid0107.mp4",
+   "event_time": 3.0,
+   "method": "default_weights",
+   "n_tracks": 16,
+   "person_near_event": false,
+   "release_time": 4.2,
+   "release_error_s": 1.2,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.0,
+   "score": 0.9984,
+   "box": [
+    72.0,
+    768.0,
+    138.0,
+    828.0
+   ],
+   "features": {
+    "near_birth": 0.6,
+    "actor_left": 1.0,
+    "static": 0.986,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.024,
+    "flat": 0.043,
+    "item_conf": 0.843,
+    "change": 1.0,
+    "peak_close": 0.726,
+    "log_area": 0.575
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.6
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0113.mp4",
+   "event_time": 6.0,
+   "method": "default_weights",
+   "n_tracks": 12,
+   "person_near_event": true,
+   "release_time": 6.84,
+   "release_error_s": 0.84,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.39,
+   "score": 0.986,
+   "box": [
+    102.0,
+    280.0,
+    150.0,
+    332.0
+   ],
+   "features": {
+    "near_birth": 0.2,
+    "actor_left": 0.189,
+    "static": 0.693,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.024,
+    "item_conf": 0.764,
+    "change": 0.935,
+    "peak_close": 0.715,
+    "log_area": 0.609
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.2
+   },
+   "drop": false,
+   "kind": null
+  },
+  {
+   "video": "vid0128.mp4",
+   "event_time": 7.0,
+   "method": "default_weights",
+   "n_tracks": 34,
+   "person_near_event": true,
+   "release_time": 9.6,
+   "release_error_s": 2.6,
+   "birth_actor": "person",
+   "birth_gap_h": 0.0,
+   "score": 0.9833,
+   "box": [
+    1155.0,
+    243.0,
+    1428.0,
+    483.0
+   ],
+   "features": {
+    "near_birth": 1.0,
+    "actor_left": 1.0,
+    "static": 1.0,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.415,
+    "item_conf": 0.0,
+    "change": 0.744,
+    "peak_close": 0.278,
+    "log_area": 0.852
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 1.0
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0133.mp4",
+   "event_time": 5.0,
+   "method": "default_weights",
+   "n_tracks": 66,
+   "person_near_event": false,
+   "release_time": 6.2,
+   "release_error_s": 1.2,
+   "birth_actor": "moving",
+   "birth_gap_h": 0.0,
+   "score": 0.9872,
+   "box": [
+    930.0,
+    522.0,
+    1002.0,
+    573.0
+   ],
+   "features": {
+    "near_birth": 0.8,
+    "actor_left": 1.0,
+    "static": 0.99,
+    "persist": 0.188,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.073,
+    "item_conf": 0.0,
+    "change": 1.0,
+    "peak_close": 0.692,
+    "log_area": 0.562
+   },
+   "owner": {
+    "kind": "moving",
+    "nearness": 0.8
+   },
+   "drop": false,
+   "kind": null
+  },
+  {
+   "video": "vid0139.mp4",
+   "event_time": 9.0,
+   "method": "default_weights",
+   "n_tracks": 44,
+   "person_near_event": true,
+   "release_time": 8.54,
+   "release_error_s": 0.46,
+   "birth_actor": "person",
+   "birth_gap_h": 0.0,
+   "score": 0.9973,
+   "box": [
+    1299.6,
+    598.2,
+    1388.1,
+    634.8
+   ],
+   "features": {
+    "near_birth": 1.0,
+    "actor_left": 0.775,
+    "static": 0.994,
+    "persist": 0.95,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.027,
+    "item_conf": 0.74,
+    "change": 0.0,
+    "peak_close": 0.541,
+    "log_area": 0.551
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 1.0
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0146.mp4",
+   "event_time": 31.0,
+   "method": "default_weights",
+   "n_tracks": 84,
+   "person_near_event": true,
+   "release_time": 37.12,
+   "release_error_s": 6.12,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.0,
+   "score": 0.9507,
+   "box": [
+    409.3,
+    315.0,
+    445.9,
+    333.3
+   ],
+   "features": {
+    "near_birth": 0.6,
+    "actor_left": 1.0,
+    "static": 0.768,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.159,
+    "item_conf": 0.0,
+    "change": 0.478,
+    "peak_close": 0.084,
+    "log_area": 0.594
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.6
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0164.mp4",
+   "event_time": 14.0,
+   "method": "default_weights",
+   "n_tracks": 112,
+   "person_near_event": true,
+   "release_time": 15.92,
+   "release_error_s": 1.92,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.0,
+   "score": 0.9895,
+   "box": [
+    824.0,
+    148.0,
+    964.0,
+    266.0
+   ],
+   "features": {
+    "near_birth": 0.6,
+    "actor_left": 1.0,
+    "static": 0.92,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.088,
+    "item_conf": 0.0,
+    "change": 1.0,
+    "peak_close": 0.464,
+    "log_area": 0.803
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.6
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0178.mp4",
+   "event_time": 8.0,
+   "method": "default_weights",
+   "n_tracks": 10,
+   "person_near_event": false,
+   "release_time": 6.3,
+   "release_error_s": 1.7,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.17,
+   "score": 0.9826,
+   "box": [
+    888.0,
+    642.0,
+    948.0,
+    660.0
+   ],
+   "features": {
+    "near_birth": 0.365,
+    "actor_left": 0.345,
+    "static": 0.964,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.048,
+    "item_conf": 0.0,
+    "change": 0.566,
+    "peak_close": 0.961,
+    "log_area": 0.415
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.365
+   },
+   "drop": false,
+   "kind": null
+  },
+  {
+   "video": "vid0183.mp4",
+   "event_time": 6.0,
+   "method": "default_weights",
+   "n_tracks": 20,
+   "person_near_event": false,
+   "release_time": 1.13,
+   "release_error_s": 4.87,
+   "birth_actor": "person",
+   "birth_gap_h": 0.0,
+   "score": 0.995,
+   "box": [
+    218.8,
+    326.6,
+    241.6,
+    349.0
+   ],
+   "features": {
+    "near_birth": 1.0,
+    "actor_left": 1.0,
+    "static": 0.988,
+    "persist": 0.978,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.0,
+    "item_conf": 0.51,
+    "change": 0.0,
+    "peak_close": 0.239,
+    "log_area": 0.428
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 1.0
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0185.mp4",
+   "event_time": 12.0,
+   "method": "default_weights",
+   "n_tracks": 18,
+   "person_near_event": true,
+   "release_time": 0.52,
+   "release_error_s": 11.48,
+   "birth_actor": "person",
+   "birth_gap_h": 0.0,
+   "score": 0.9654,
+   "box": [
+    624.0,
+    153.0,
+    726.0,
+    357.0
+   ],
+   "features": {
+    "near_birth": 1.0,
+    "actor_left": 1.0,
+    "static": 1.0,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.48,
+    "item_conf": 0.0,
+    "change": 0.739,
+    "peak_close": 0.015,
+    "log_area": 0.75
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 1.0
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0196.mp4",
+   "event_time": 14.0,
+   "method": "default_weights",
+   "n_tracks": 42,
+   "person_near_event": true,
+   "release_time": 26.4,
+   "release_error_s": 12.4,
+   "birth_actor": "person",
+   "birth_gap_h": 0.0,
+   "score": 0.9875,
+   "box": [
+    1515.0,
+    489.0,
+    1551.0,
+    519.0
+   ],
+   "features": {
+    "near_birth": 1.0,
+    "actor_left": 1.0,
+    "static": 0.932,
+    "persist": 0.8,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.009,
+    "item_conf": 0.0,
+    "change": 0.82,
+    "peak_close": 0.01,
+    "log_area": 0.44
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 1.0
+   },
+   "drop": false,
+   "kind": null
+  },
+  {
+   "video": "vid0200.mp4",
+   "event_time": 5.0,
+   "method": "default_weights",
+   "n_tracks": 20,
+   "person_near_event": false,
+   "release_time": 5.1,
+   "release_error_s": 0.1,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.23,
+   "score": 0.9875,
+   "box": [
+    1095.0,
+    645.0,
+    1140.0,
+    711.0
+   ],
+   "features": {
+    "near_birth": 0.315,
+    "actor_left": 0.0,
+    "static": 0.892,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.0,
+    "item_conf": 0.243,
+    "change": 1.0,
+    "peak_close": 0.961,
+    "log_area": 0.51
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.315
+   },
+   "drop": false,
+   "kind": null
+  },
+  {
+   "video": "vid0217.mp4",
+   "event_time": 5.0,
+   "method": "default_weights",
+   "n_tracks": 10,
+   "person_near_event": false,
+   "release_time": 2.0,
+   "release_error_s": 3.0,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.0,
+   "score": 0.9871,
+   "box": [
+    254.9,
+    332.3,
+    320.2,
+    427.0
+   ],
+   "features": {
+    "near_birth": 0.6,
+    "actor_left": 1.0,
+    "static": 0.83,
+    "persist": 0.974,
+    "late_birth": 1.0,
+    "inside_actor": 0.094,
+    "flat": 0.364,
+    "item_conf": 0.934,
+    "change": 1.0,
+    "peak_close": 0.257,
+    "log_area": 0.795
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.6
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0237.mp4",
+   "event_time": 4.0,
+   "method": "default_weights",
+   "n_tracks": 43,
+   "person_near_event": false,
+   "release_time": 6.1,
+   "release_error_s": 2.1,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.0,
+   "score": 0.9714,
+   "box": [
+    693.6,
+    724.8,
+    757.5,
+    777.0
+   ],
+   "features": {
+    "near_birth": 0.6,
+    "actor_left": 1.0,
+    "static": 0.87,
+    "persist": 0.385,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.035,
+    "item_conf": 0.396,
+    "change": 0.0,
+    "peak_close": 0.487,
+    "log_area": 0.579
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.6
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0239.mp4",
+   "event_time": 1.0,
+   "method": "default_weights",
+   "n_tracks": 112,
+   "person_near_event": true,
+   "release_time": 1.5,
+   "release_error_s": 0.5,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.0,
+   "score": 0.9927,
+   "box": [
+    715.2,
+    734.1,
+    796.8,
+    790.2
+   ],
+   "features": {
+    "near_birth": 0.6,
+    "actor_left": 1.0,
+    "static": 0.825,
+    "persist": 0.939,
+    "late_birth": 0.0,
+    "inside_actor": 0.0,
+    "flat": 0.026,
+    "item_conf": 0.959,
+    "change": 0.0,
+    "peak_close": 0.852,
+    "log_area": 0.586
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.6
+   },
+   "drop": false,
+   "kind": null
+  },
+  {
+   "video": "vid0246.mp4",
+   "event_time": 4.0,
+   "method": "default_weights",
+   "n_tracks": 79,
+   "person_near_event": true,
+   "release_time": 4.52,
+   "release_error_s": 0.52,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.0,
+   "score": 0.9761,
+   "box": [
+    994.0,
+    242.0,
+    1150.0,
+    440.0
+   ],
+   "features": {
+    "near_birth": 0.6,
+    "actor_left": 1.0,
+    "static": 0.885,
+    "persist": 0.995,
+    "late_birth": 1.0,
+    "inside_actor": 0.142,
+    "flat": 0.418,
+    "item_conf": 0.0,
+    "change": 0.588,
+    "peak_close": 0.894,
+    "log_area": 0.918
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.6
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0250.mp4",
+   "event_time": 8.0,
+   "method": "default_weights",
+   "n_tracks": 48,
+   "person_near_event": true,
+   "release_time": 10.0,
+   "release_error_s": 2.0,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.0,
+   "score": 0.9837,
+   "box": [
+    1164.0,
+    300.0,
+    1218.0,
+    327.0
+   ],
+   "features": {
+    "near_birth": 0.8,
+    "actor_left": 1.0,
+    "static": 1.0,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.1,
+    "flat": 0.11,
+    "item_conf": 0.0,
+    "change": 0.669,
+    "peak_close": 0.278,
+    "log_area": 0.462
+   },
+   "owner": {
+    "kind": "moving",
+    "nearness": 0.8
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0290.mp4",
+   "event_time": 4.0,
+   "method": "default_weights",
+   "n_tracks": 57,
+   "person_near_event": true,
+   "release_time": 6.81,
+   "release_error_s": 2.81,
+   "birth_actor": "person",
+   "birth_gap_h": 0.0,
+   "score": 0.9888,
+   "box": [
+    894.0,
+    594.0,
+    1458.0,
+    939.0
+   ],
+   "features": {
+    "near_birth": 1.0,
+    "actor_left": 1.0,
+    "static": 0.968,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.408,
+    "item_conf": 0.0,
+    "change": 1.0,
+    "peak_close": 0.367,
+    "log_area": 0.993
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 1.0
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0312.mp4",
+   "event_time": 18.0,
+   "method": "default_weights",
+   "n_tracks": 15,
+   "person_near_event": true,
+   "release_time": 21.6,
+   "release_error_s": 3.6,
+   "birth_actor": "person",
+   "birth_gap_h": 0.0,
+   "score": 0.9934,
+   "box": [
+    3432.0,
+    696.0,
+    3546.0,
+    954.0
+   ],
+   "features": {
+    "near_birth": 1.0,
+    "actor_left": 1.0,
+    "static": 0.985,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.098,
+    "item_conf": 0.0,
+    "change": 0.794,
+    "peak_close": 0.278,
+    "log_area": 0.665
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 1.0
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0316.mp4",
+   "event_time": 6.0,
+   "method": "default_weights",
+   "n_tracks": 21,
+   "person_near_event": true,
+   "release_time": 3.4,
+   "release_error_s": 2.6,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.0,
+   "score": 0.9864,
+   "box": [
+    254.0,
+    328.0,
+    272.0,
+    354.0
+   ],
+   "features": {
+    "near_birth": 0.6,
+    "actor_left": 1.0,
+    "static": 0.982,
+    "persist": 0.98,
+    "late_birth": 1.0,
+    "inside_actor": 0.04,
+    "flat": 0.269,
+    "item_conf": 0.498,
+    "change": 0.829,
+    "peak_close": 0.371,
+    "log_area": 0.438
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.6
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0323.mp4",
+   "event_time": 4.0,
+   "method": "default_weights",
+   "n_tracks": 33,
+   "person_near_event": true,
+   "release_time": 0.2,
+   "release_error_s": 3.8,
+   "birth_actor": "person",
+   "birth_gap_h": 0.21,
+   "score": 0.9795,
+   "box": [
+    900.6,
+    820.5,
+    1054.8,
+    891.6
+   ],
+   "features": {
+    "near_birth": 0.555,
+    "actor_left": 1.0,
+    "static": 0.734,
+    "persist": 1.0,
+    "late_birth": 0.0,
+    "inside_actor": 0.0,
+    "flat": 0.02,
+    "item_conf": 0.621,
+    "change": 1.0,
+    "peak_close": 0.219,
+    "log_area": 0.682
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 0.555
+   },
+   "drop": false,
+   "kind": null
+  },
+  {
+   "video": "vid0325.mp4",
+   "event_time": 1.0,
+   "method": "default_weights",
+   "n_tracks": 4,
+   "person_near_event": false,
+   "release_time": 5.0,
+   "release_error_s": 4.0,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.34,
+   "score": 0.7798,
+   "box": [
+    1131.9,
+    656.1,
+    1167.0,
+    672.9
+   ],
+   "features": {
+    "near_birth": 0.228,
+    "actor_left": 0.011,
+    "static": 0.998,
+    "persist": 0.625,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.023,
+    "item_conf": 0.226,
+    "change": 0.0,
+    "peak_close": 0.202,
+    "log_area": 0.36
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.228
+   },
+   "drop": false,
+   "kind": null
+  },
+  {
+   "video": "vid0362.mp4",
+   "event_time": 7.0,
+   "method": "default_weights",
+   "n_tracks": 12,
+   "person_near_event": true,
+   "release_time": 7.71,
+   "release_error_s": 0.71,
+   "birth_actor": "person",
+   "birth_gap_h": 0.1,
+   "score": 0.9926,
+   "box": [
+    252.2,
+    177.5,
+    269.5,
+    185.5
+   ],
+   "features": {
+    "near_birth": 0.752,
+    "actor_left": 1.0,
+    "static": 0.952,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.046,
+    "item_conf": 0.0,
+    "change": 0.53,
+    "peak_close": 0.593,
+    "log_area": 0.497
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 0.752
+   },
+   "drop": true,
+   "kind": "littering"
+  },
+  {
+   "video": "vid0363.mp4",
+   "event_time": 12.0,
+   "method": "default_weights",
+   "n_tracks": 46,
+   "person_near_event": true,
+   "release_time": 12.6,
+   "release_error_s": 0.6,
+   "birth_actor": "moving",
+   "birth_gap_h": 0.0,
+   "score": 0.9969,
+   "box": [
+    819.0,
+    519.0,
+    894.0,
+    567.0
+   ],
+   "features": {
+    "near_birth": 0.8,
+    "actor_left": 1.0,
+    "static": 0.975,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.027,
+    "item_conf": 0.0,
+    "change": 0.95,
+    "peak_close": 0.75,
+    "log_area": 0.553
+   },
+   "owner": {
+    "kind": "moving",
+    "nearness": 0.8
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0378.mp4",
+   "event_time": 5.0,
+   "method": "default_weights",
+   "n_tracks": 16,
+   "person_near_event": true,
+   "release_time": 9.7,
+   "release_error_s": 4.7,
+   "birth_actor": "person",
+   "birth_gap_h": 0.0,
+   "score": 0.9958,
+   "box": [
+    659.2,
+    623.7,
+    688.5,
+    638.4
+   ],
+   "features": {
+    "near_birth": 1.0,
+    "actor_left": 1.0,
+    "static": 0.994,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.0,
+    "item_conf": 0.739,
+    "change": 0.0,
+    "peak_close": 0.147,
+    "log_area": 0.322
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 1.0
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0381.mp4",
+   "event_time": 24.0,
+   "method": "default_weights",
+   "n_tracks": 24,
+   "person_near_event": true,
+   "release_time": 25.17,
+   "release_error_s": 1.17,
+   "birth_actor": "person",
+   "birth_gap_h": 0.0,
+   "score": 0.9987,
+   "box": [
+    306.0,
+    789.0,
+    468.0,
+    984.0
+   ],
+   "features": {
+    "near_birth": 1.0,
+    "actor_left": 1.0,
+    "static": 0.694,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.147,
+    "item_conf": 0.351,
+    "change": 0.863,
+    "peak_close": 1.0,
+    "log_area": 0.822
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 1.0
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0382.mp4",
+   "event_time": 3.0,
+   "method": "default_weights",
+   "n_tracks": 54,
+   "person_near_event": true,
+   "release_time": 16.9,
+   "release_error_s": 13.9,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.0,
+   "score": 0.9581,
+   "box": [
+    879.0,
+    873.0,
+    930.0,
+    900.0
+   ],
+   "features": {
+    "near_birth": 0.6,
+    "actor_left": 1.0,
+    "static": 0.682,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.111,
+    "item_conf": 0.0,
+    "change": 0.795,
+    "peak_close": 0.003,
+    "log_area": 0.691
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.6
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0392.mp4",
+   "event_time": 2.0,
+   "method": "default_weights",
+   "n_tracks": 84,
+   "person_near_event": false,
+   "release_time": 1.32,
+   "release_error_s": 0.68,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.0,
+   "score": 0.9509,
+   "box": [
+    290.0,
+    528.0,
+    312.0,
+    580.0
+   ],
+   "features": {
+    "near_birth": 0.6,
+    "actor_left": 0.496,
+    "static": 0.729,
+    "persist": 0.034,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.047,
+    "item_conf": 0.0,
+    "change": 0.715,
+    "peak_close": 0.825,
+    "log_area": 0.533
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.6
+   },
+   "drop": false,
+   "kind": null
+  },
+  {
+   "video": "vid0452.mp4",
+   "event_time": 13.0,
+   "method": "default_weights",
+   "n_tracks": 69,
+   "person_near_event": true,
+   "release_time": 5.88,
+   "release_error_s": 7.12,
+   "birth_actor": "person",
+   "birth_gap_h": 0.0,
+   "score": 0.9917,
+   "box": [
+    282.0,
+    56.0,
+    412.0,
+    80.0
+   ],
+   "features": {
+    "near_birth": 1.0,
+    "actor_left": 1.0,
+    "static": 0.767,
+    "persist": 0.996,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.02,
+    "item_conf": 0.0,
+    "change": 1.0,
+    "peak_close": 0.08,
+    "log_area": 0.623
+   },
+   "owner": {
+    "kind": "person",
+    "nearness": 1.0
+   },
+   "drop": true,
+   "kind": "dumping"
+  },
+  {
+   "video": "vid0481.mp4",
+   "event_time": 17.0,
+   "method": "default_weights",
+   "n_tracks": 12,
+   "person_near_event": false,
+   "release_time": 13.47,
+   "release_error_s": 3.53,
+   "birth_actor": "vehicle",
+   "birth_gap_h": 0.02,
+   "score": 0.9849,
+   "box": [
+    514.0,
+    500.0,
+    530.0,
+    530.0
+   ],
+   "features": {
+    "near_birth": 0.577,
+    "actor_left": 1.0,
+    "static": 0.981,
+    "persist": 1.0,
+    "late_birth": 1.0,
+    "inside_actor": 0.0,
+    "flat": 0.0,
+    "item_conf": 0.0,
+    "change": 1.0,
+    "peak_close": 0.187,
+    "log_area": 0.422
+   },
+   "owner": {
+    "kind": "vehicle",
+    "nearness": 0.577
+   },
+   "drop": true,
+   "kind": "dumping"
+  }
+ ]
+}

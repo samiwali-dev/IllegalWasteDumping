@@ -1,0 +1,1266 @@
+{
+ "data": "aboda (outside test set, never used for tuning; labels by the project)",
+ "source": "https://github.com/kevinlin311tw/ABODA",
+ "rule": "locator.is_drop, trained_on_labels (artifacts/locator.json, 123 fit videos), whole video, no window-model input",
+ "tracker": "iou",
+ "summary": {
+  "videos_labelled": 11,
+  "with_object_left": 11,
+  "with_nothing_left": 0,
+  "items_labelled": 11,
+  "items_found": 6,
+  "videos_with_an_item_found": 6,
+  "top_pick_found": 6,
+  "any_drop_on_object_videos": 9,
+  "false_alarm_videos_nothing_left": 0,
+  "extra_drops": 73,
+  "extra_drops_per_minute": 3.49,
+  "time_error_median_s": 6.73,
+  "hit_rule": "IoU >= 0.3 with a labelled box (hidden object: within 3.0 s); one drop per item"
+ },
+ "rows": [
+  {
+   "video": "video1.avi",
+   "abandoned": true,
+   "duration": 73.0,
+   "drops": [
+    {
+     "release": 47.61,
+     "evidence_t": 47.61,
+     "box": [
+      125.0,
+      312.0,
+      170.0,
+      377.0
+     ],
+     "score": 0.9,
+     "owner": "person"
+    },
+    {
+     "release": 72.01,
+     "evidence_t": 72.11,
+     "box": [
+      607.0,
+      77.0,
+      615.0,
+      96.0
+     ],
+     "score": 0.699,
+     "owner": "person"
+    }
+   ],
+   "items": 1,
+   "found": 1,
+   "hit": true,
+   "top_hit": true,
+   "item_results": [
+    {
+     "release_time": 43.2,
+     "box": [
+      119.1,
+      304.7,
+      170.6,
+      362.6
+     ],
+     "found": true,
+     "best_iou": 0.627,
+     "time_error_s": 4.41
+    }
+   ],
+   "extra": 1,
+   "seconds": 37.9
+  },
+  {
+   "video": "video2.avi",
+   "abandoned": true,
+   "duration": 93.9,
+   "drops": [
+    {
+     "release": 88.52,
+     "evidence_t": 89.22,
+     "box": [
+      456.8,
+      78.8,
+      475.9,
+      110.2
+     ],
+     "score": 0.781,
+     "owner": "person"
+    },
+    {
+     "release": 71.0,
+     "evidence_t": 71.0,
+     "box": [
+      456.8,
+      78.8,
+      475.9,
+      110.2
+     ],
+     "score": 0.722,
+     "owner": "person"
+    }
+   ],
+   "items": 1,
+   "found": 1,
+   "hit": true,
+   "top_hit": true,
+   "item_results": [
+    {
+     "release_time": 69.53,
+     "box": [
+      455.8,
+      71.4,
+      482.0,
+      110.3
+     ],
+     "found": true,
+     "best_iou": 0.588,
+     "time_error_s": 18.99
+    }
+   ],
+   "extra": 1,
+   "seconds": 33.9
+  },
+  {
+   "video": "video3.avi",
+   "abandoned": true,
+   "duration": 86.9,
+   "drops": [
+    {
+     "release": 64.83,
+     "evidence_t": 67.0,
+     "box": [
+      214.9,
+      217.1,
+      255.4,
+      246.4
+     ],
+     "score": 0.849,
+     "owner": "person"
+    }
+   ],
+   "items": 1,
+   "found": 1,
+   "hit": true,
+   "top_hit": true,
+   "item_results": [
+    {
+     "release_time": 56.8,
+     "box": [
+      213.8,
+      203.9,
+      264.6,
+      249.9
+     ],
+     "found": true,
+     "best_iou": 0.508,
+     "time_error_s": 8.03
+    }
+   ],
+   "extra": 0,
+   "seconds": 31.6
+  },
+  {
+   "video": "video4.avi",
+   "abandoned": true,
+   "duration": 38.9,
+   "drops": [
+    {
+     "release": 19.52,
+     "evidence_t": 19.52,
+     "box": [
+      450.0,
+      384.8,
+      477.0,
+      411.8
+     ],
+     "score": 0.771,
+     "owner": "person"
+    }
+   ],
+   "items": 1,
+   "found": 0,
+   "hit": false,
+   "top_hit": false,
+   "item_results": [
+    {
+     "release_time": 16.0,
+     "box": [
+      451.0,
+      350.7,
+      508.2,
+      414.1
+     ],
+     "found": false,
+     "best_iou": 0.192,
+     "time_error_s": null
+    }
+   ],
+   "extra": 1,
+   "seconds": 15.9
+  },
+  {
+   "video": "video5.avi",
+   "abandoned": true,
+   "duration": 109.9,
+   "drops": [
+    {
+     "release": 66.43,
+     "evidence_t": 66.63,
+     "box": [
+      137.2,
+      201.4,
+      168.8,
+      228.4
+     ],
+     "score": 0.892,
+     "owner": "person"
+    },
+    {
+     "release": 91.62,
+     "evidence_t": 91.73,
+     "box": [
+      137.2,
+      201.4,
+      168.8,
+      228.4
+     ],
+     "score": 0.888,
+     "owner": "person"
+    },
+    {
+     "release": 76.31,
+     "evidence_t": 76.41,
+     "box": [
+      155.4,
+      4.5,
+      226.2,
+      102.0
+     ],
+     "score": 0.789,
+     "owner": "person"
+    },
+    {
+     "release": 53.62,
+     "evidence_t": 53.62,
+     "box": [
+      335.2,
+      424.1,
+      366.8,
+      457.9
+     ],
+     "score": 0.774,
+     "owner": "person"
+    },
+    {
+     "release": 75.21,
+     "evidence_t": 76.21,
+     "box": [
+      318.7,
+      60.0,
+      327.7,
+      78.3
+     ],
+     "score": 0.762,
+     "owner": "person"
+    },
+    {
+     "release": 106.71,
+     "evidence_t": 107.21,
+     "box": [
+      3.9,
+      4.7,
+      180.5,
+      147.3
+     ],
+     "score": 0.703,
+     "owner": "moving"
+    },
+    {
+     "release": 76.31,
+     "evidence_t": 76.41,
+     "box": [
+      245.2,
+      79.9,
+      256.5,
+      93.4
+     ],
+     "score": 0.551,
+     "owner": "person"
+    }
+   ],
+   "items": 1,
+   "found": 1,
+   "hit": true,
+   "top_hit": true,
+   "item_results": [
+    {
+     "release_time": 30.8,
+     "box": [
+      132.9,
+      195.2,
+      171.8,
+      230.9
+     ],
+     "found": true,
+     "best_iou": 0.614,
+     "time_error_s": 35.63
+    }
+   ],
+   "extra": 6,
+   "seconds": 40.9
+  },
+  {
+   "video": "video6.avi",
+   "abandoned": true,
+   "duration": 224.9,
+   "drops": [
+    {
+     "release": 8.51,
+     "evidence_t": 8.71,
+     "box": [
+      267.8,
+      202.5,
+      356.6,
+      317.2
+     ],
+     "score": 0.89,
+     "owner": "person"
+    },
+    {
+     "release": 214.81,
+     "evidence_t": 215.72,
+     "box": [
+      259.9,
+      202.5,
+      338.6,
+      294.8
+     ],
+     "score": 0.821,
+     "owner": "person"
+    },
+    {
+     "release": 183.52,
+     "evidence_t": 183.52,
+     "box": [
+      142.9,
+      315.0,
+      187.9,
+      348.8
+     ],
+     "score": 0.732,
+     "owner": "person"
+    },
+    {
+     "release": 211.21,
+     "evidence_t": 211.81,
+     "box": [
+      102.4,
+      92.2,
+      124.9,
+      120.4
+     ],
+     "score": 0.727,
+     "owner": "person"
+    },
+    {
+     "release": 213.91,
+     "evidence_t": 214.51,
+     "box": [
+      200.2,
+      34.9,
+      225.0,
+      54.0
+     ],
+     "score": 0.725,
+     "owner": "person"
+    },
+    {
+     "release": 210.41,
+     "evidence_t": 211.81,
+     "box": [
+      88.9,
+      160.9,
+      114.8,
+      172.1
+     ],
+     "score": 0.712,
+     "owner": "person"
+    },
+    {
+     "release": 216.92,
+     "evidence_t": 218.12,
+     "box": [
+      418.5,
+      55.1,
+      436.5,
+      66.4
+     ],
+     "score": 0.677,
+     "owner": "person"
+    },
+    {
+     "release": 210.71,
+     "evidence_t": 210.71,
+     "box": [
+      436.5,
+      117.0,
+      470.2,
+      157.5
+     ],
+     "score": 0.671,
+     "owner": "person"
+    },
+    {
+     "release": 210.21,
+     "evidence_t": 211.01,
+     "box": [
+      352.5,
+      197.1,
+      364.6,
+      216.7
+     ],
+     "score": 0.627,
+     "owner": "person"
+    },
+    {
+     "release": 215.22,
+     "evidence_t": 216.52,
+     "box": [
+      239.6,
+      164.2,
+      250.9,
+      195.8
+     ],
+     "score": 0.624,
+     "owner": "moving"
+    },
+    {
+     "release": 213.91,
+     "evidence_t": 214.41,
+     "box": [
+      185.6,
+      148.5,
+      209.2,
+      182.2
+     ],
+     "score": 0.599,
+     "owner": "person"
+    },
+    {
+     "release": 189.72,
+     "evidence_t": 190.82,
+     "box": [
+      102.4,
+      97.9,
+      122.6,
+      120.4
+     ],
+     "score": 0.597,
+     "owner": "person"
+    },
+    {
+     "release": 214.41,
+     "evidence_t": 214.41,
+     "box": [
+      78.8,
+      97.9,
+      144.0,
+      144.0
+     ],
+     "score": 0.57,
+     "owner": "person"
+    },
+    {
+     "release": 201.0,
+     "evidence_t": 202.4,
+     "box": [
+      418.5,
+      261.0,
+      433.1,
+      273.4
+     ],
+     "score": 0.504,
+     "owner": "person"
+    },
+    {
+     "release": 194.73,
+     "evidence_t": 195.73,
+     "box": [
+      157.5,
+      154.1,
+      180.0,
+      166.5
+     ],
+     "score": 0.501,
+     "owner": "person"
+    },
+    {
+     "release": 193.03,
+     "evidence_t": 194.23,
+     "box": [
+      437.6,
+      117.0,
+      474.8,
+      158.6
+     ],
+     "score": 0.495,
+     "owner": "person"
+    },
+    {
+     "release": 196.63,
+     "evidence_t": 196.73,
+     "box": [
+      424.1,
+      59.6,
+      444.4,
+      73.1
+     ],
+     "score": 0.49,
+     "owner": "person"
+    },
+    {
+     "release": 189.92,
+     "evidence_t": 190.62,
+     "box": [
+      88.9,
+      160.9,
+      117.0,
+      172.1
+     ],
+     "score": 0.476,
+     "owner": "person"
+    }
+   ],
+   "items": 1,
+   "found": 0,
+   "hit": false,
+   "top_hit": false,
+   "item_results": [
+    {
+     "release_time": 114.2,
+     "box": [
+      179.7,
+      303.9,
+      235.2,
+      337.2
+     ],
+     "found": false,
+     "best_iou": 0.057,
+     "time_error_s": null
+    }
+   ],
+   "extra": 18,
+   "seconds": 91.0
+  },
+  {
+   "video": "video7.avi",
+   "abandoned": true,
+   "duration": 160.1,
+   "drops": [],
+   "items": 1,
+   "found": 0,
+   "hit": false,
+   "top_hit": false,
+   "item_results": [
+    {
+     "release_time": 120.47,
+     "box": [
+      120.2,
+      79.3,
+      187.6,
+      153.9
+     ],
+     "found": false,
+     "best_iou": 0.0,
+     "time_error_s": null
+    }
+   ],
+   "extra": 0,
+   "seconds": 56.9
+  },
+  {
+   "video": "video8.avi",
+   "abandoned": true,
+   "duration": 159.4,
+   "drops": [],
+   "items": 1,
+   "found": 0,
+   "hit": false,
+   "top_hit": false,
+   "item_results": [
+    {
+     "release_time": 120.23,
+     "box": [
+      93.2,
+      196.8,
+      293.2,
+      258.6
+     ],
+     "found": false,
+     "best_iou": 0.0,
+     "time_error_s": null
+    }
+   ],
+   "extra": 0,
+   "seconds": 56.7
+  },
+  {
+   "video": "video9.avi",
+   "abandoned": true,
+   "duration": 82.8,
+   "drops": [
+    {
+     "release": 32.73,
+     "evidence_t": 36.8,
+     "box": [
+      416.2,
+      136.1,
+      486.0,
+      218.2
+     ],
+     "score": 0.88,
+     "owner": "person"
+    },
+    {
+     "release": 36.6,
+     "evidence_t": 36.8,
+     "box": [
+      416.2,
+      136.1,
+      486.0,
+      218.2
+     ],
+     "score": 0.873,
+     "owner": "person"
+    }
+   ],
+   "items": 1,
+   "found": 1,
+   "hit": true,
+   "top_hit": true,
+   "item_results": [
+    {
+     "release_time": 34.16,
+     "box": [
+      416.9,
+      126.9,
+      480.4,
+      216.6
+     ],
+     "found": true,
+     "best_iou": 0.809,
+     "time_error_s": 1.43
+    }
+   ],
+   "extra": 1,
+   "seconds": 31.1
+  },
+  {
+   "video": "video10.avi",
+   "abandoned": true,
+   "duration": 75.3,
+   "drops": [
+    {
+     "release": 47.01,
+     "evidence_t": 47.21,
+     "box": [
+      157.5,
+      181.1,
+      252.0,
+      253.1
+     ],
+     "score": 0.838,
+     "owner": "person"
+    },
+    {
+     "release": 35.6,
+     "evidence_t": 35.8,
+     "box": [
+      383.4,
+      178.8,
+      566.6,
+      227.9
+     ],
+     "score": 0.837,
+     "owner": "person"
+    }
+   ],
+   "items": 1,
+   "found": 1,
+   "hit": true,
+   "top_hit": true,
+   "item_results": [
+    {
+     "release_time": 41.57,
+     "box": [
+      157.5,
+      184.1,
+      255.9,
+      250.7
+     ],
+     "found": true,
+     "best_iou": 0.891,
+     "time_error_s": 5.44
+    }
+   ],
+   "extra": 1,
+   "seconds": 29.2
+  },
+  {
+   "video": "video11.avi",
+   "abandoned": true,
+   "duration": 150.0,
+   "drops": [
+    {
+     "release": 113.6,
+     "evidence_t": 125.5,
+     "box": [
+      314.0,
+      310.0,
+      349.0,
+      392.0
+     ],
+     "score": 0.892,
+     "owner": "person"
+    },
+    {
+     "release": 146.7,
+     "evidence_t": 146.7,
+     "box": [
+      312.0,
+      209.0,
+      336.0,
+      249.0
+     ],
+     "score": 0.804,
+     "owner": "person"
+    },
+    {
+     "release": 119.6,
+     "evidence_t": 119.7,
+     "box": [
+      497.0,
+      200.0,
+      524.0,
+      279.0
+     ],
+     "score": 0.8,
+     "owner": "person"
+    },
+    {
+     "release": 143.3,
+     "evidence_t": 144.1,
+     "box": [
+      603.0,
+      153.0,
+      618.0,
+      207.0
+     ],
+     "score": 0.795,
+     "owner": "person"
+    },
+    {
+     "release": 149.4,
+     "evidence_t": 149.5,
+     "box": [
+      24.0,
+      315.0,
+      46.0,
+      339.0
+     ],
+     "score": 0.792,
+     "owner": "person"
+    },
+    {
+     "release": 119.3,
+     "evidence_t": 121.4,
+     "box": [
+      400.0,
+      134.0,
+      414.0,
+      181.0
+     ],
+     "score": 0.789,
+     "owner": "person"
+    },
+    {
+     "release": 136.6,
+     "evidence_t": 140.8,
+     "box": [
+      293.0,
+      117.0,
+      306.0,
+      136.0
+     ],
+     "score": 0.788,
+     "owner": "person"
+    },
+    {
+     "release": 145.2,
+     "evidence_t": 145.2,
+     "box": [
+      400.0,
+      134.0,
+      414.0,
+      181.0
+     ],
+     "score": 0.787,
+     "owner": "person"
+    },
+    {
+     "release": 125.5,
+     "evidence_t": 125.8,
+     "box": [
+      312.0,
+      209.0,
+      336.0,
+      249.0
+     ],
+     "score": 0.785,
+     "owner": "person"
+    },
+    {
+     "release": 4.5,
+     "evidence_t": 4.6,
+     "box": [
+      321.0,
+      345.0,
+      352.0,
+      384.0
+     ],
+     "score": 0.78,
+     "owner": "person"
+    },
+    {
+     "release": 145.5,
+     "evidence_t": 145.8,
+     "box": [
+      343.0,
+      224.0,
+      353.0,
+      236.0
+     ],
+     "score": 0.771,
+     "owner": "person"
+    },
+    {
+     "release": 143.1,
+     "evidence_t": 144.1,
+     "box": [
+      603.0,
+      153.0,
+      618.0,
+      207.0
+     ],
+     "score": 0.766,
+     "owner": "person"
+    },
+    {
+     "release": 149.1,
+     "evidence_t": 149.2,
+     "box": [
+      554.0,
+      161.0,
+      563.0,
+      185.0
+     ],
+     "score": 0.764,
+     "owner": "person"
+    },
+    {
+     "release": 148.2,
+     "evidence_t": 148.4,
+     "box": [
+      503.0,
+      114.0,
+      511.0,
+      135.0
+     ],
+     "score": 0.76,
+     "owner": "person"
+    },
+    {
+     "release": 147.2,
+     "evidence_t": 147.3,
+     "box": [
+      448.0,
+      228.0,
+      466.0,
+      269.0
+     ],
+     "score": 0.759,
+     "owner": "person"
+    },
+    {
+     "release": 147.8,
+     "evidence_t": 147.9,
+     "box": [
+      44.0,
+      134.0,
+      57.0,
+      156.0
+     ],
+     "score": 0.757,
+     "owner": "person"
+    },
+    {
+     "release": 53.5,
+     "evidence_t": 56.2,
+     "box": [
+      497.0,
+      200.0,
+      530.0,
+      278.0
+     ],
+     "score": 0.737,
+     "owner": "person"
+    },
+    {
+     "release": 134.2,
+     "evidence_t": 134.3,
+     "box": [
+      582.0,
+      136.0,
+      597.0,
+      151.0
+     ],
+     "score": 0.711,
+     "owner": "vehicle"
+    },
+    {
+     "release": 144.5,
+     "evidence_t": 148.2,
+     "box": [
+      414.0,
+      199.0,
+      438.0,
+      218.0
+     ],
+     "score": 0.711,
+     "owner": "person"
+    },
+    {
+     "release": 148.3,
+     "evidence_t": 149.5,
+     "box": [
+      222.0,
+      98.0,
+      247.0,
+      124.0
+     ],
+     "score": 0.706,
+     "owner": "person"
+    },
+    {
+     "release": 147.0,
+     "evidence_t": 147.3,
+     "box": [
+      448.0,
+      277.0,
+      463.0,
+      286.0
+     ],
+     "score": 0.699,
+     "owner": "person"
+    },
+    {
+     "release": 73.8,
+     "evidence_t": 73.8,
+     "box": [
+      315.0,
+      311.0,
+      349.0,
+      392.0
+     ],
+     "score": 0.699,
+     "owner": "person"
+    },
+    {
+     "release": 126.5,
+     "evidence_t": 126.7,
+     "box": [
+      343.0,
+      224.0,
+      353.0,
+      236.0
+     ],
+     "score": 0.692,
+     "owner": "person"
+    },
+    {
+     "release": 53.4,
+     "evidence_t": 53.5,
+     "box": [
+      223.0,
+      226.0,
+      256.0,
+      252.0
+     ],
+     "score": 0.684,
+     "owner": "person"
+    },
+    {
+     "release": 66.4,
+     "evidence_t": 67.6,
+     "box": [
+      448.0,
+      231.0,
+      466.0,
+      270.0
+     ],
+     "score": 0.672,
+     "owner": "person"
+    },
+    {
+     "release": 147.9,
+     "evidence_t": 148.6,
+     "box": [
+      104.0,
+      169.0,
+      117.0,
+      187.0
+     ],
+     "score": 0.668,
+     "owner": "person"
+    },
+    {
+     "release": 101.7,
+     "evidence_t": 103.9,
+     "box": [
+      104.0,
+      169.0,
+      116.0,
+      186.0
+     ],
+     "score": 0.661,
+     "owner": "person"
+    },
+    {
+     "release": 131.2,
+     "evidence_t": 131.3,
+     "box": [
+      448.0,
+      228.0,
+      466.0,
+      269.0
+     ],
+     "score": 0.654,
+     "owner": "person"
+    },
+    {
+     "release": 41.2,
+     "evidence_t": 54.2,
+     "box": [
+      73.0,
+      122.0,
+      82.0,
+      147.0
+     ],
+     "score": 0.651,
+     "owner": "person"
+    },
+    {
+     "release": 147.0,
+     "evidence_t": 148.8,
+     "box": [
+      127.0,
+      287.0,
+      143.0,
+      319.0
+     ],
+     "score": 0.646,
+     "owner": "person"
+    },
+    {
+     "release": 145.7,
+     "evidence_t": 146.4,
+     "box": [
+      258.0,
+      104.0,
+      266.0,
+      125.0
+     ],
+     "score": 0.625,
+     "owner": "person"
+    },
+    {
+     "release": 132.3,
+     "evidence_t": 134.7,
+     "box": [
+      414.0,
+      118.0,
+      430.0,
+      139.0
+     ],
+     "score": 0.616,
+     "owner": "person"
+    },
+    {
+     "release": 90.5,
+     "evidence_t": 90.6,
+     "box": [
+      349.0,
+      136.0,
+      378.0,
+      197.0
+     ],
+     "score": 0.614,
+     "owner": "person"
+    },
+    {
+     "release": 68.9,
+     "evidence_t": 82.9,
+     "box": [
+      84.0,
+      166.0,
+      94.0,
+      191.0
+     ],
+     "score": 0.613,
+     "owner": "person"
+    },
+    {
+     "release": 129.3,
+     "evidence_t": 129.4,
+     "box": [
+      503.0,
+      114.0,
+      511.0,
+      135.0
+     ],
+     "score": 0.58,
+     "owner": "person"
+    },
+    {
+     "release": 138.1,
+     "evidence_t": 138.2,
+     "box": [
+      418.4,
+      286.1,
+      638.9,
+      361.2
+     ],
+     "score": 0.58,
+     "owner": "person"
+    },
+    {
+     "release": 86.5,
+     "evidence_t": 87.6,
+     "box": [
+      44.0,
+      135.0,
+      56.0,
+      157.0
+     ],
+     "score": 0.57,
+     "owner": "person"
+    },
+    {
+     "release": 114.3,
+     "evidence_t": 114.9,
+     "box": [
+      343.0,
+      224.0,
+      353.0,
+      236.0
+     ],
+     "score": 0.564,
+     "owner": "person"
+    },
+    {
+     "release": 123.7,
+     "evidence_t": 123.8,
+     "box": [
+      44.0,
+      134.0,
+      56.0,
+      156.0
+     ],
+     "score": 0.563,
+     "owner": "person"
+    },
+    {
+     "release": 118.5,
+     "evidence_t": 118.5,
+     "box": [
+      448.0,
+      229.0,
+      466.0,
+      270.0
+     ],
+     "score": 0.555,
+     "owner": "person"
+    },
+    {
+     "release": 139.1,
+     "evidence_t": 139.1,
+     "box": [
+      75.0,
+      121.0,
+      81.0,
+      147.0
+     ],
+     "score": 0.54,
+     "owner": "person"
+    },
+    {
+     "release": 78.6,
+     "evidence_t": 78.6,
+     "box": [
+      343.0,
+      224.0,
+      353.0,
+      236.0
+     ],
+     "score": 0.516,
+     "owner": "person"
+    },
+    {
+     "release": 120.2,
+     "evidence_t": 120.2,
+     "box": [
+      448.0,
+      276.0,
+      463.0,
+      285.0
+     ],
+     "score": 0.498,
+     "owner": "person"
+    },
+    {
+     "release": 140.2,
+     "evidence_t": 141.2,
+     "box": [
+      448.0,
+      228.0,
+      466.0,
+      269.0
+     ],
+     "score": 0.435,
+     "owner": "person"
+    }
+   ],
+   "items": 1,
+   "found": 0,
+   "hit": false,
+   "top_hit": false,
+   "item_results": [
+    {
+     "release_time": 35.54,
+     "box": [
+      403.9,
+      233.3,
+      418.2,
+      251.5
+     ],
+     "found": false,
+     "best_iou": 0.0,
+     "time_error_s": null
+    }
+   ],
+   "extra": 44,
+   "seconds": 100.4
+  }
+ ]
+}

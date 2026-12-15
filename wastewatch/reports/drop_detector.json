@@ -1,0 +1,2263 @@
+{
+ "data": "MIVIA validation (80 videos, the same split used for model selection: optimistic)",
+ "rule": "locator drop rule, default weights, whole video, no window-model input; see VARIANTS in the script",
+ "videos": 80,
+ "variants": {
+  "base": {
+   "tp": 30,
+   "fp": 22,
+   "fn": 10,
+   "tn": 18,
+   "precision": 0.577,
+   "recall": 0.75,
+   "f1": 0.652,
+   "time_error_median_s": 1.45,
+   "time_within_2s": 0.633
+  },
+  "base+late": {
+   "tp": 29,
+   "fp": 21,
+   "fn": 11,
+   "tn": 19,
+   "precision": 0.58,
+   "recall": 0.725,
+   "f1": 0.644,
+   "time_error_median_s": 1.49,
+   "time_within_2s": 0.655
+  },
+  "base+late+alone": {
+   "tp": 29,
+   "fp": 21,
+   "fn": 11,
+   "tn": 19,
+   "precision": 0.58,
+   "recall": 0.725,
+   "f1": 0.644,
+   "time_error_median_s": 1.49,
+   "time_within_2s": 0.621
+  },
+  "base+late+ghost": {
+   "tp": 25,
+   "fp": 18,
+   "fn": 15,
+   "tn": 22,
+   "precision": 0.581,
+   "recall": 0.625,
+   "f1": 0.602,
+   "time_error_median_s": 1.97,
+   "time_within_2s": 0.52
+  },
+  "base+late+shaky": {
+   "tp": 28,
+   "fp": 17,
+   "fn": 12,
+   "tn": 23,
+   "precision": 0.622,
+   "recall": 0.7,
+   "f1": 0.659,
+   "time_error_median_s": 1.45,
+   "time_within_2s": 0.643
+  },
+  "full": {
+   "tp": 24,
+   "fp": 15,
+   "fn": 16,
+   "tn": 25,
+   "precision": 0.615,
+   "recall": 0.6,
+   "f1": 0.608,
+   "time_error_median_s": 1.79,
+   "time_within_2s": 0.5
+  }
+ },
+ "rows": [
+  {
+   "video": "vid0004.mp4",
+   "label": 1,
+   "event_time": 15.0,
+   "duration": 18.2,
+   "candidates": [],
+   "seconds": 16.1
+  },
+  {
+   "video": "vid0007.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 9.4,
+   "candidates": [],
+   "seconds": 5.0
+  },
+  {
+   "video": "vid0008.mp4",
+   "label": 1,
+   "event_time": 16.0,
+   "duration": 27.1,
+   "candidates": [
+    {
+     "release": 2.0,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 8.9,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 16.0,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 20.8,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 9.6
+  },
+  {
+   "video": "vid0009.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 31.7,
+   "candidates": [
+    {
+     "release": 13.7,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 20.9,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 21.2,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 28.1,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 28.9,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 28.9,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 11.7
+  },
+  {
+   "video": "vid0013.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 61.7,
+   "candidates": [],
+   "seconds": 20.4
+  },
+  {
+   "video": "vid0020.mp4",
+   "label": 1,
+   "event_time": 2.0,
+   "duration": 2.8,
+   "candidates": [
+    {
+     "release": 1.6,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 1.7
+  },
+  {
+   "video": "vid0032.mp4",
+   "label": 1,
+   "event_time": 8.0,
+   "duration": 10.5,
+   "candidates": [
+    {
+     "release": 9.11,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 4.1
+  },
+  {
+   "video": "vid0035.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 18.3,
+   "candidates": [
+    {
+     "release": 11.7,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": false
+    }
+   ],
+   "seconds": 7.2
+  },
+  {
+   "video": "vid0036.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 24.9,
+   "candidates": [
+    {
+     "release": 0.7,
+     "owner": "person",
+     "late": false,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 0.9,
+     "owner": "person",
+     "late": false,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 7.8,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 23.0,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 10.0
+  },
+  {
+   "video": "vid0041.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 9.8,
+   "candidates": [
+    {
+     "release": 1.1,
+     "owner": "person",
+     "late": false,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 3.6,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 5.41,
+     "owner": "person",
+     "late": true,
+     "alone": false,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 6.61,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    }
+   ],
+   "seconds": 4.5
+  },
+  {
+   "video": "vid0056.mp4",
+   "label": 1,
+   "event_time": 4.0,
+   "duration": 15.0,
+   "candidates": [
+    {
+     "release": 1.84,
+     "owner": "vehicle",
+     "late": false,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 2.63,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 4.63,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 4.63,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 5.03,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 6.06,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 7.82,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 14.44,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 4.8
+  },
+  {
+   "video": "vid0071.mp4",
+   "label": 1,
+   "event_time": 2.0,
+   "duration": 62.6,
+   "candidates": [
+    {
+     "release": 53.02,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 18.8
+  },
+  {
+   "video": "vid0077.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 28.9,
+   "candidates": [
+    {
+     "release": 11.3,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 12.7,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 18.7,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 20.1,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 20.3,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 28.2,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 28.0,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 11.5
+  },
+  {
+   "video": "vid0081.mp4",
+   "label": 1,
+   "event_time": 6.0,
+   "duration": 8.9,
+   "candidates": [],
+   "seconds": 3.5
+  },
+  {
+   "video": "vid0083.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 50.4,
+   "candidates": [],
+   "seconds": 17.5
+  },
+  {
+   "video": "vid0087.mp4",
+   "label": 1,
+   "event_time": 1.0,
+   "duration": 4.7,
+   "candidates": [
+    {
+     "release": 1.2,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 1.92,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 2.4
+  },
+  {
+   "video": "vid0095.mp4",
+   "label": 1,
+   "event_time": 4.0,
+   "duration": 14.3,
+   "candidates": [
+    {
+     "release": 5.97,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 8.59,
+     "owner": "moving",
+     "late": true,
+     "alone": false,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 8.0,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 8.83,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 9.43,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 8.83,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 8.83,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 9.43,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 8.83,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 9.43,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": false
+    },
+    {
+     "release": 8.83,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 12.17,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 12.17,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    }
+   ],
+   "seconds": 4.1
+  },
+  {
+   "video": "vid0096.mp4",
+   "label": 1,
+   "event_time": 5.0,
+   "duration": 7.4,
+   "candidates": [
+    {
+     "release": 5.21,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 2.9
+  },
+  {
+   "video": "vid0099.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 11.1,
+   "candidates": [
+    {
+     "release": 0.52,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    }
+   ],
+   "seconds": 8.3
+  },
+  {
+   "video": "vid0100.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 12.8,
+   "candidates": [
+    {
+     "release": 1.3,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 3.7,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 4.5,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 6.7,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 9.5,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 8.6,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 6.0
+  },
+  {
+   "video": "vid0107.mp4",
+   "label": 1,
+   "event_time": 3.0,
+   "duration": 7.8,
+   "candidates": [
+    {
+     "release": 4.12,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 5.72,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 3.1
+  },
+  {
+   "video": "vid0113.mp4",
+   "label": 1,
+   "event_time": 6.0,
+   "duration": 7.8,
+   "candidates": [],
+   "seconds": 2.9
+  },
+  {
+   "video": "vid0116.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 16.2,
+   "candidates": [],
+   "seconds": 6.6
+  },
+  {
+   "video": "vid0119.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 19.9,
+   "candidates": [],
+   "seconds": 8.1
+  },
+  {
+   "video": "vid0120.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 9.9,
+   "candidates": [
+    {
+     "release": 3.8,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 4.5
+  },
+  {
+   "video": "vid0123.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 10.0,
+   "candidates": [
+    {
+     "release": 3.12,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 3.4
+  },
+  {
+   "video": "vid0128.mp4",
+   "label": 1,
+   "event_time": 7.0,
+   "duration": 57.2,
+   "candidates": [
+    {
+     "release": 9.6,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 18.9
+  },
+  {
+   "video": "vid0133.mp4",
+   "label": 1,
+   "event_time": 5.0,
+   "duration": 17.0,
+   "candidates": [
+    {
+     "release": 9.2,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 13.6,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 13.2,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 13.6,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 15.32,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 6.4
+  },
+  {
+   "video": "vid0139.mp4",
+   "label": 1,
+   "event_time": 9.0,
+   "duration": 9.1,
+   "candidates": [
+    {
+     "release": 7.72,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 3.8
+  },
+  {
+   "video": "vid0146.mp4",
+   "label": 1,
+   "event_time": 31.0,
+   "duration": 62.2,
+   "candidates": [],
+   "seconds": 23.1
+  },
+  {
+   "video": "vid0164.mp4",
+   "label": 1,
+   "event_time": 14.0,
+   "duration": 30.0,
+   "candidates": [
+    {
+     "release": 16.92,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 9.6
+  },
+  {
+   "video": "vid0172.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 13.2,
+   "candidates": [],
+   "seconds": 4.9
+  },
+  {
+   "video": "vid0178.mp4",
+   "label": 1,
+   "event_time": 8.0,
+   "duration": 12.2,
+   "candidates": [],
+   "seconds": 5.1
+  },
+  {
+   "video": "vid0182.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 10.9,
+   "candidates": [],
+   "seconds": 4.2
+  },
+  {
+   "video": "vid0183.mp4",
+   "label": 1,
+   "event_time": 6.0,
+   "duration": 8.1,
+   "candidates": [
+    {
+     "release": 0.63,
+     "owner": "person",
+     "late": false,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 1.21,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 1.21,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 1.21,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 3.0
+  },
+  {
+   "video": "vid0185.mp4",
+   "label": 1,
+   "event_time": 12.0,
+   "duration": 11.8,
+   "candidates": [
+    {
+     "release": 0.64,
+     "owner": "person",
+     "late": false,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 4.6
+  },
+  {
+   "video": "vid0186.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 26.2,
+   "candidates": [
+    {
+     "release": 9.7,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 19.2,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 9.1
+  },
+  {
+   "video": "vid0191.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 15.2,
+   "candidates": [],
+   "seconds": 5.8
+  },
+  {
+   "video": "vid0196.mp4",
+   "label": 1,
+   "event_time": 14.0,
+   "duration": 61.1,
+   "candidates": [
+    {
+     "release": 55.7,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 59.6,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 59.7,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 22.7
+  },
+  {
+   "video": "vid0200.mp4",
+   "label": 1,
+   "event_time": 5.0,
+   "duration": 28.9,
+   "candidates": [],
+   "seconds": 10.4
+  },
+  {
+   "video": "vid0210.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 27.3,
+   "candidates": [],
+   "seconds": 8.6
+  },
+  {
+   "video": "vid0217.mp4",
+   "label": 1,
+   "event_time": 5.0,
+   "duration": 9.2,
+   "candidates": [
+    {
+     "release": 3.0,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 3.0,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    }
+   ],
+   "seconds": 3.2
+  },
+  {
+   "video": "vid0237.mp4",
+   "label": 1,
+   "event_time": 4.0,
+   "duration": 7.1,
+   "candidates": [
+    {
+     "release": 6.1,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 2.7
+  },
+  {
+   "video": "vid0239.mp4",
+   "label": 1,
+   "event_time": 1.0,
+   "duration": 5.5,
+   "candidates": [
+    {
+     "release": 0.4,
+     "owner": "vehicle",
+     "late": false,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 1.4,
+     "owner": "vehicle",
+     "late": false,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 1.5,
+     "owner": "vehicle",
+     "late": false,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 2.6,
+     "owner": "vehicle",
+     "late": true,
+     "alone": false,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 3.5,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 4.5,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 5.4,
+     "owner": "vehicle",
+     "late": true,
+     "alone": false,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 5.5,
+     "owner": "vehicle",
+     "late": true,
+     "alone": false,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 5.5,
+     "owner": "vehicle",
+     "late": true,
+     "alone": false,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 5.5,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 5.5,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 5.5,
+     "owner": "vehicle",
+     "late": true,
+     "alone": false,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 2.4
+  },
+  {
+   "video": "vid0246.mp4",
+   "label": 1,
+   "event_time": 4.0,
+   "duration": 35.6,
+   "candidates": [
+    {
+     "release": 2.32,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 2.32,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 2.32,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 5.4,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 5.4,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 20.12,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 33.72,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 33.72,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 34.92,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 11.1
+  },
+  {
+   "video": "vid0250.mp4",
+   "label": 1,
+   "event_time": 8.0,
+   "duration": 12.1,
+   "candidates": [
+    {
+     "release": 0.8,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 6.6,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 7.0,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 4.8
+  },
+  {
+   "video": "vid0281.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 25.9,
+   "candidates": [
+    {
+     "release": 22.4,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 8.9
+  },
+  {
+   "video": "vid0290.mp4",
+   "label": 1,
+   "event_time": 4.0,
+   "duration": 8.5,
+   "candidates": [],
+   "seconds": 3.6
+  },
+  {
+   "video": "vid0300.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 39.8,
+   "candidates": [
+    {
+     "release": 0.9,
+     "owner": "person",
+     "late": false,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 0.7,
+     "owner": "person",
+     "late": false,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 5.3,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 17.3,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 29.1,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 34.8,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 13.3
+  },
+  {
+   "video": "vid0301.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 12.3,
+   "candidates": [
+    {
+     "release": 2.3,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 3.3,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 7.61,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 7.61,
+     "owner": "person",
+     "late": true,
+     "alone": false,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 8.61,
+     "owner": "person",
+     "late": true,
+     "alone": false,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 7.81,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 8.61,
+     "owner": "person",
+     "late": true,
+     "alone": false,
+     "ghost": true,
+     "shaky": false
+    },
+    {
+     "release": 9.81,
+     "owner": "person",
+     "late": true,
+     "alone": false,
+     "ghost": true,
+     "shaky": false
+    }
+   ],
+   "seconds": 5.3
+  },
+  {
+   "video": "vid0312.mp4",
+   "label": 1,
+   "event_time": 18.0,
+   "duration": 69.5,
+   "candidates": [
+    {
+     "release": 3.0,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    }
+   ],
+   "seconds": 32.8
+  },
+  {
+   "video": "vid0316.mp4",
+   "label": 1,
+   "event_time": 6.0,
+   "duration": 7.6,
+   "candidates": [
+    {
+     "release": 3.4,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 2.9
+  },
+  {
+   "video": "vid0323.mp4",
+   "label": 1,
+   "event_time": 4.0,
+   "duration": 9.2,
+   "candidates": [
+    {
+     "release": 0.1,
+     "owner": "person",
+     "late": false,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 0.2,
+     "owner": "person",
+     "late": false,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 3.8,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 3.6
+  },
+  {
+   "video": "vid0325.mp4",
+   "label": 1,
+   "event_time": 1.0,
+   "duration": 6.0,
+   "candidates": [],
+   "seconds": 2.5
+  },
+  {
+   "video": "vid0329.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 55.5,
+   "candidates": [],
+   "seconds": 19.7
+  },
+  {
+   "video": "vid0331.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 44.0,
+   "candidates": [
+    {
+     "release": 19.9,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 18.7,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 23.4,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 22.2,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 29.6,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 30.8,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 32.0,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 33.2,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 32.1,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 38.5,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 38.5,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 40.3,
+     "owner": "moving",
+     "late": true,
+     "alone": false,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 41.2,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 16.2
+  },
+  {
+   "video": "vid0339.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 52.4,
+   "candidates": [],
+   "seconds": 18.6
+  },
+  {
+   "video": "vid0343.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 40.5,
+   "candidates": [
+    {
+     "release": 25.03,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": false
+    },
+    {
+     "release": 27.63,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": false
+    }
+   ],
+   "seconds": 12.4
+  },
+  {
+   "video": "vid0346.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 10.7,
+   "candidates": [
+    {
+     "release": 2.1,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 8.9,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 8.4,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 4.2
+  },
+  {
+   "video": "vid0362.mp4",
+   "label": 1,
+   "event_time": 7.0,
+   "duration": 12.6,
+   "candidates": [
+    {
+     "release": 9.11,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 4.1
+  },
+  {
+   "video": "vid0363.mp4",
+   "label": 1,
+   "event_time": 12.0,
+   "duration": 17.2,
+   "candidates": [
+    {
+     "release": 12.6,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    }
+   ],
+   "seconds": 6.4
+  },
+  {
+   "video": "vid0367.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 27.9,
+   "candidates": [],
+   "seconds": 10.3
+  },
+  {
+   "video": "vid0378.mp4",
+   "label": 1,
+   "event_time": 5.0,
+   "duration": 65.9,
+   "candidates": [
+    {
+     "release": 6.9,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    }
+   ],
+   "seconds": 25.4
+  },
+  {
+   "video": "vid0381.mp4",
+   "label": 1,
+   "event_time": 24.0,
+   "duration": 45.2,
+   "candidates": [
+    {
+     "release": 11.17,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 24.42,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 23.75,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 24.17,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 32.0,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 16.2
+  },
+  {
+   "video": "vid0382.mp4",
+   "label": 1,
+   "event_time": 3.0,
+   "duration": 19.3,
+   "candidates": [
+    {
+     "release": 4.0,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 6.9,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 7.7,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 8.8,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 16.1,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 16.9,
+     "owner": "vehicle",
+     "late": true,
+     "alone": false,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 16.9,
+     "owner": "vehicle",
+     "late": true,
+     "alone": false,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 7.1
+  },
+  {
+   "video": "vid0392.mp4",
+   "label": 1,
+   "event_time": 2.0,
+   "duration": 8.9,
+   "candidates": [],
+   "seconds": 3.0
+  },
+  {
+   "video": "vid0403.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 35.2,
+   "candidates": [],
+   "seconds": 11.6
+  },
+  {
+   "video": "vid0409.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 13.9,
+   "candidates": [
+    {
+     "release": 0.8,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 5.3
+  },
+  {
+   "video": "vid0411.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 63.1,
+   "candidates": [
+    {
+     "release": 4.7,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 37.8,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 44.1,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 45.3,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 46.9,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 57.8,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 59.1,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 61.0,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 62.2,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 62.1,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 62.8,
+     "owner": "moving",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    }
+   ],
+   "seconds": 22.4
+  },
+  {
+   "video": "vid0419.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 36.8,
+   "candidates": [
+    {
+     "release": 0.9,
+     "owner": "person",
+     "late": false,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 8.8,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 25.2,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 12.4
+  },
+  {
+   "video": "vid0428.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 23.8,
+   "candidates": [
+    {
+     "release": 9.2,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    }
+   ],
+   "seconds": 8.0
+  },
+  {
+   "video": "vid0436.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 21.3,
+   "candidates": [],
+   "seconds": 8.7
+  },
+  {
+   "video": "vid0441.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 41.9,
+   "candidates": [],
+   "seconds": 13.3
+  },
+  {
+   "video": "vid0452.mp4",
+   "label": 1,
+   "event_time": 13.0,
+   "duration": 26.4,
+   "candidates": [
+    {
+     "release": 1.71,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 1.71,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 5.34,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 5.92,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 7.22,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    },
+    {
+     "release": 11.51,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    },
+    {
+     "release": 19.81,
+     "owner": "person",
+     "late": true,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 8.6
+  },
+  {
+   "video": "vid0464.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 21.1,
+   "candidates": [],
+   "seconds": 8.5
+  },
+  {
+   "video": "vid0467.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 39.9,
+   "candidates": [
+    {
+     "release": 19.92,
+     "owner": "vehicle",
+     "late": true,
+     "alone": true,
+     "ghost": false,
+     "shaky": true
+    }
+   ],
+   "seconds": 14.5
+  },
+  {
+   "video": "vid0481.mp4",
+   "label": 1,
+   "event_time": 17.0,
+   "duration": 14.0,
+   "candidates": [],
+   "seconds": 5.0
+  },
+  {
+   "video": "vid0489.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 6.5,
+   "candidates": [
+    {
+     "release": 0.9,
+     "owner": "vehicle",
+     "late": false,
+     "alone": true,
+     "ghost": true,
+     "shaky": true
+    }
+   ],
+   "seconds": 2.8
+  },
+  {
+   "video": "vid0490.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 58.0,
+   "candidates": [],
+   "seconds": 20.3
+  },
+  {
+   "video": "vid0491.mp4",
+   "label": 0,
+   "event_time": null,
+   "duration": 27.3,
+   "candidates": [],
+   "seconds": 9.8
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "reported_room": {
+    "max_target_score": 0.038536302745342255,
+    "target_detection_at_025": false,
+    "total_detections_at_025": 3
+  },
+  "reported_strap_crop": {
+    "max_target_score": 0.08541085571050644,
+    "target_detection_at_025": false,
+    "total_detections_at_025": 0
+  }
+}

@@ -1,0 +1,304 @@
+{
+ "data": "MIVIA validation dumping videos, 5 frames around the annotated time",
+ "videos": 40,
+ "summary": {
+  "640_conf0.25": {
+   "videos_with_no_person_in_any_frame": 20,
+   "frames_with_person": 59,
+   "frames": 200
+  },
+  "1280_conf0.25": {
+   "videos_with_no_person_in_any_frame": 15,
+   "frames_with_person": 63,
+   "frames": 200
+  },
+  "1280_conf0.10": {
+   "videos_with_no_person_in_any_frame": 9,
+   "frames_with_person": 95,
+   "frames": 200
+  }
+ },
+ "rows": [
+  {
+   "video": "vid0004.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 0
+  },
+  {
+   "video": "vid0008.mp4",
+   "frames": 5,
+   "640_conf0.25": 4,
+   "1280_conf0.25": 4,
+   "1280_conf0.10": 5
+  },
+  {
+   "video": "vid0020.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 0
+  },
+  {
+   "video": "vid0032.mp4",
+   "frames": 5,
+   "640_conf0.25": 4,
+   "1280_conf0.25": 4,
+   "1280_conf0.10": 4
+  },
+  {
+   "video": "vid0056.mp4",
+   "frames": 5,
+   "640_conf0.25": 3,
+   "1280_conf0.25": 1,
+   "1280_conf0.10": 2
+  },
+  {
+   "video": "vid0071.mp4",
+   "frames": 5,
+   "640_conf0.25": 5,
+   "1280_conf0.25": 5,
+   "1280_conf0.10": 5
+  },
+  {
+   "video": "vid0081.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 0
+  },
+  {
+   "video": "vid0087.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 1,
+   "1280_conf0.10": 1
+  },
+  {
+   "video": "vid0095.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 1
+  },
+  {
+   "video": "vid0096.mp4",
+   "frames": 5,
+   "640_conf0.25": 1,
+   "1280_conf0.25": 3,
+   "1280_conf0.10": 3
+  },
+  {
+   "video": "vid0107.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 3
+  },
+  {
+   "video": "vid0113.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 1,
+   "1280_conf0.10": 5
+  },
+  {
+   "video": "vid0128.mp4",
+   "frames": 5,
+   "640_conf0.25": 2,
+   "1280_conf0.25": 1,
+   "1280_conf0.10": 3
+  },
+  {
+   "video": "vid0133.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 0
+  },
+  {
+   "video": "vid0139.mp4",
+   "frames": 5,
+   "640_conf0.25": 5,
+   "1280_conf0.25": 5,
+   "1280_conf0.10": 5
+  },
+  {
+   "video": "vid0146.mp4",
+   "frames": 5,
+   "640_conf0.25": 4,
+   "1280_conf0.25": 4,
+   "1280_conf0.10": 4
+  },
+  {
+   "video": "vid0164.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 1,
+   "1280_conf0.10": 1
+  },
+  {
+   "video": "vid0178.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 0
+  },
+  {
+   "video": "vid0183.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 0
+  },
+  {
+   "video": "vid0185.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 3,
+   "1280_conf0.10": 5
+  },
+  {
+   "video": "vid0196.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 2,
+   "1280_conf0.10": 3
+  },
+  {
+   "video": "vid0200.mp4",
+   "frames": 5,
+   "640_conf0.25": 1,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 0
+  },
+  {
+   "video": "vid0217.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 1
+  },
+  {
+   "video": "vid0237.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 1,
+   "1280_conf0.10": 2
+  },
+  {
+   "video": "vid0239.mp4",
+   "frames": 5,
+   "640_conf0.25": 1,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 2
+  },
+  {
+   "video": "vid0246.mp4",
+   "frames": 5,
+   "640_conf0.25": 4,
+   "1280_conf0.25": 2,
+   "1280_conf0.10": 3
+  },
+  {
+   "video": "vid0250.mp4",
+   "frames": 5,
+   "640_conf0.25": 2,
+   "1280_conf0.25": 2,
+   "1280_conf0.10": 3
+  },
+  {
+   "video": "vid0290.mp4",
+   "frames": 5,
+   "640_conf0.25": 1,
+   "1280_conf0.25": 1,
+   "1280_conf0.10": 3
+  },
+  {
+   "video": "vid0312.mp4",
+   "frames": 5,
+   "640_conf0.25": 5,
+   "1280_conf0.25": 4,
+   "1280_conf0.10": 5
+  },
+  {
+   "video": "vid0316.mp4",
+   "frames": 5,
+   "640_conf0.25": 5,
+   "1280_conf0.25": 4,
+   "1280_conf0.10": 4
+  },
+  {
+   "video": "vid0323.mp4",
+   "frames": 5,
+   "640_conf0.25": 1,
+   "1280_conf0.25": 1,
+   "1280_conf0.10": 1
+  },
+  {
+   "video": "vid0325.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 0
+  },
+  {
+   "video": "vid0362.mp4",
+   "frames": 5,
+   "640_conf0.25": 2,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 2
+  },
+  {
+   "video": "vid0363.mp4",
+   "frames": 5,
+   "640_conf0.25": 1,
+   "1280_conf0.25": 1,
+   "1280_conf0.10": 1
+  },
+  {
+   "video": "vid0378.mp4",
+   "frames": 5,
+   "640_conf0.25": 4,
+   "1280_conf0.25": 5,
+   "1280_conf0.10": 5
+  },
+  {
+   "video": "vid0381.mp4",
+   "frames": 5,
+   "640_conf0.25": 4,
+   "1280_conf0.25": 5,
+   "1280_conf0.10": 5
+  },
+  {
+   "video": "vid0382.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 1,
+   "1280_conf0.10": 5
+  },
+  {
+   "video": "vid0392.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 1
+  },
+  {
+   "video": "vid0452.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 1,
+   "1280_conf0.10": 2
+  },
+  {
+   "video": "vid0481.mp4",
+   "frames": 5,
+   "640_conf0.25": 0,
+   "1280_conf0.25": 0,
+   "1280_conf0.10": 0
+  }
+ ],
+ "note": "Many MIVIA people are privacy-blurred by the dataset or inside vehicles; a detector cannot see a blurred person, which is why the locator also uses moving figures."
+}

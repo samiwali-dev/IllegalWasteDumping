@@ -1,0 +1,13 @@
+# ByteTrack for the actor tracker (detect/actors.py, tracker="bytetrack"). Fixed before measuring, not tuned:
+# * new tracks start from 0.10, the same person threshold as the IoU tracker (detect/actors.PERSON_CONF), so both
+#   trackers see the same people;
+# * boxes from 0.05 to 0.10 can only CONTINUE an existing track (ByteTrack's second association stage);
+# * track_buffer 10 frames: ByteTrack assumes 30 fps, the locator samples at ~10 fps, so this keeps a lost
+#   track for about 1 s (the IoU tracker keeps IDs through 0.8 s gaps).
+tracker_type: bytetrack
+track_high_thresh: 0.10
+track_low_thresh: 0.05
+new_track_thresh: 0.10
+track_buffer: 10
+match_thresh: 0.8
+fuse_score: True

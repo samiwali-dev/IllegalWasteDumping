@@ -1,0 +1,12 @@
+# Allow-list for wastewatch/Dockerfile (context = project root). Datasets are mounted, never copied.
+*
+!third_party/movinet_pytorch-0.2.2-py3-none-any.whl
+!wastewatch/requirements.txt
+!wastewatch/backend/
+!wastewatch/algorithms/
+!wastewatch/reports/
+!wastewatch/web/dist/
+!wastewatch/web/label/
+**/__pycache__
+# locator diagnostic pictures are frames of dataset videos
+wastewatch/reports/**/*.jpg

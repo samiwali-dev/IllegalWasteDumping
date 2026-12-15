@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وسم الفيديوهات · Labelling</title>
+<style>
+  :root { --bg:#F5F7FA; --card:#fff; --line:#E3E8EF; --text:#17283C; --muted:#6B788D; --brand:#0A8063; --danger:#C64545; --warn:#B46520; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.5 system-ui, "Segoe UI", Tahoma, sans-serif; }
+  header { display:flex; align-items:center; gap:14px; padding:12px 18px; background:var(--card); border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  header h1 { font-size:18px; margin:0; }
+  .grow { flex:1; }
+  .progress { min-width:220px; }
+  .bar { height:8px; background:#E7ECF2; border-radius:4px; overflow:hidden; }
+  .bar > div { height:100%; background:var(--brand); width:0; transition:width .3s; }
+  main { display:grid; grid-template-columns: 280px 1fr; gap:16px; padding:16px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } #list { max-height: 220px; } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; }
+  #list { overflow:auto; max-height: calc(100vh - 110px); }
+  #list button { display:flex; width:100%; justify-content:space-between; gap:8px; padding:9px 12px; border:0; border-bottom:1px solid var(--line); background:none; cursor:pointer; font:inherit; color:inherit; text-align:start; }
+  #list button:hover { background:#F1F5F9; }
+  #list button.active { background:#E8F4EE; }
+  .tag { font-size:11px; padding:1px 7px; border-radius:9px; background:#ECF0F4; color:var(--muted); }
+  .tag.done { background:#DDF3EA; color:var(--brand); }
+  .tag.val { background:#E6EEFB; color:#2557A7; }
+  #stage { position:relative; background:#0F1B2B; border-radius:10px 10px 0 0; overflow:hidden; }
+  video { display:block; width:100%; max-height:62vh; background:#0F1B2B; }
+  canvas { position:absolute; inset:0; width:100%; height:100%; cursor:crosshair; }
+  .controls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding:12px; border-top:1px solid var(--line); }
+  button.btn { border:1px solid var(--line); background:#fff; border-radius:8px; padding:8px 12px; cursor:pointer; font:inherit; color:var(--text); }
+  button.btn:hover { background:#F1F5F9; }
+  button.primary { background:var(--brand); border-color:var(--brand); color:#fff; }
+  button.primary:hover { background:#08704F; }
+  button:disabled { opacity:.5; cursor:not-allowed; }
+  .info { padding:12px; display:grid; gap:6px; border-top:1px solid var(--line); }
+  .muted { color:var(--muted); font-size:12px; }
+  .err { color:var(--danger); }
+  .ok { color:var(--brand); }
+  kbd { font-family:ui-monospace, monospace; font-size:11px; background:#EEF2F6; border:1px solid var(--line); border-radius:4px; padding:0 4px; }
+  select { border:1px solid var(--line); border-radius:8px; padding:6px 8px; font:inherit; background:#fff; }
+  #items { display:flex; flex-wrap:wrap; gap:6px; align-items:center; padding:8px 12px; border-top:1px solid var(--line); }
+  .chip { display:inline-flex; align-items:center; gap:4px; border:1px solid var(--line); border-radius:16px; padding:3px 4px 3px 10px; background:#fff; cursor:pointer; font:inherit; }
+  .chip.active { border-color:#FF3B30; background:#FFF1F0; }
+  .chip .x { border:0; background:none; cursor:pointer; color:var(--danger); font-size:15px; line-height:1; padding:0 4px; }
+  .tag.test { background:#FCEBD9; color:var(--warn); }
+  input[type=text] { border:1px solid var(--line); border-radius:8px; padding:7px 10px; font:inherit; }
+  .time { font-variant-numeric: tabular-nums; direction:ltr; display:inline-block; }
+</style>
+</head>
+<body>
+<header>
+  <h1 data-t="title"></h1>
+  <select id="dataset" aria-label="dataset"><option value="mivia"></option><option value="aboda"></option></select>
+  <span class="muted" id="rule"></span>
+  <span class="grow"></span>
+  <div class="progress"><div class="muted" id="progressText"></div><div class="bar"><div id="progressBar"></div></div></div>
+  <input type="text" id="labeller" maxlength="60" data-ph="name">
+  <button class="btn" id="lang"></button>
+</header>
+<main>
+  <nav class="card" id="list" aria-label="videos"></nav>
+  <section class="card">
+    <div id="stage">
+      <video id="video" preload="auto" playsinline muted></video>
+      <canvas id="canvas"></canvas>
+    </div>
+    <div class="controls">
+      <button class="btn" data-step="-1">−1s</button>
+      <button class="btn" data-step="-0.1">−0.1s</button>
+      <button class="btn" id="play"></button>
+      <button class="btn" data-step="0.1">+0.1s</button>
+      <button class="btn" data-step="1">+1s</button>
+      <span class="time" id="clock">0.00 s</span>
+      <span class="grow"></span>
+      <button class="btn" id="markStart"></button>
+      <button class="btn" id="mark"></button>
+      <button class="btn" id="markEnd"></button>
+      <label><input type="checkbox" id="hidden"> <span data-t="notVisible"></span></label>
+      <label id="noneLeftWrap" hidden><input type="checkbox" id="noneLeft"> <span data-t="noneLeft"></span></label>
+      <button class="btn" id="clearBox" data-t="clearBox"></button>
+      <button class="btn primary" id="save"></button>
+      <button class="btn" id="next"></button>
+    </div>
+    <div id="items">
+      <b data-t="itemsTitle"></b>
+      <span id="chips"></span>
+      <button class="btn" id="addItem"></button>
+      <span class="muted" data-t="itemsHelp"></span>
+    </div>
+    <div class="controls" id="kindRow">
+      <b data-t="kind"></b>
+      <label><input type="radio" name="kind" value="littering"> <span data-t="littering"></span></label>
+      <label><input type="radio" name="kind" value="dumping"> <span data-t="dumping"></span></label>
+      <label><input type="radio" name="kind" value=""> <span data-t="unsure"></span></label>
+      <span class="muted" data-t="kindHelp"></span>
+    </div>
+    <div class="info">
+      <div><b id="steps"></b></div>
+      <div class="muted" data-t="help"></div>
+      <div id="state"></div>
+      <div id="status" aria-live="polite"></div>
+    </div>
+  </section>
+</main>
+<script>
+const T = {
+  ar: { title:'وسم فيديوهات الرمي', rule:'فيديوهات التدريب والتحقق فقط — فيديوهات الاختبار محظورة',
+        name:'اسمك (اختياري)', lang:'English', play:'تشغيل / إيقاف', mark:'تحديد لحظة الرمي', save:'حفظ والتالي',
+        notVisible:'الجسم غير ظاهر', clearBox:'مسح الصندوق',
+        steps:'١) أوقف الفيديو عند بداية الفعل (يمسك الجسم أو يتجه لرميه) واضغط «بداية الفعل». ٢) أوقفه لحظة ترك الجسم واضغط «تحديد لحظة الرمي». ٣) أوقفه عند نهاية الفعل (يبتعد عن الجسم) واضغط «نهاية الفعل». ٤) ارسم مربعاً حول الجسم المرمي. ٥) اختر النوع واحفظ.',
+        help:'اختصارات: مسافة تشغيل/إيقاف · ← → 0.1 ث · Shift+← → 1 ث · B بداية · M لحظة الرمي · E نهاية · A قطعة ثانية · S حفظ · N التالي',
+        markStart:'بداية الفعل', markEnd:'نهاية الفعل', start:'البداية', end:'النهاية',
+        kind:'النوع:', littering:'رمي مخلفات (جسم صغير)', dumping:'تفريغ نفايات (كيس كبير، عدة أجسام، أو من سيارة)', unsure:'غير متأكد',
+        kindHelp:'البداية والنهاية والنوع اختيارية، لكنها تعلّم النموذج متى يبدأ الفعل وينتهي.',
+        badSpan:'لحظة الرمي لازم تكون بين البداية والنهاية', signIn:'سجّل الدخول في المنصة أولاً بحساب مراجع، ثم ارجع لهذه الصفحة.',
+        progress:(a,b)=>`تم وسم ${a} من ${b}`, val:'تحقق', fit:'تدريب', done:'تم',
+        release:'لحظة الرمي', box:'الصندوق', none:'لا يوجد', annotated:'الوقت في بيانات MIVIA',
+        saved:'تم الحفظ ✓', needMark:'حدد لحظة الرمي أولاً', needBox:'ارسم مربعاً حول الجسم أو اختر «الجسم غير ظاهر»',
+        allDone:'تم وسم كل الفيديوهات، شكراً!', next:'التالي بدون حفظ', loadErr:'تعذّر تحميل القائمة',
+        itemsTitle:'القطع:', addItem:'＋ قطعة ثانية', item:'القطعة', of:'من', emptyItem:'(فاضية)',
+        itemsHelp:'لو رمى أكثر من شي: حدد الأولى، اضغط «قطعة ثانية» (A) وحدد الثانية. اضغط على أي قطعة لتعديلها.',
+        itemErr:n=>`القطعة ${n}: `,
+        setMivia:'MIVIA (تدريب وتحقق)', setAboda:'ABODA (اختبار فقط)',
+        ruleAboda:'بيانات خارجية للاختبار فقط — لا يُدرَّب عليها أبداً', test:'اختبار', markAboda:'لحظة ترك الغرض',
+        noneLeft:'ما فيه غرض متروك في هذا الفيديو', noCopy:'ما فيه نسخة للمتصفح بعد: شغّل evaluation/prepare_external.py',
+        stepsAboda:'١) أوقف الفيديو لما يبدأ الشخص يحط الغرض واضغط «بداية الفعل». ٢) أوقفه لحظة ما يترك الغرض واضغط «لحظة ترك الغرض». ٣) أوقفه لما يبتعد الشخص واضغط «نهاية الفعل». ٤) ارسم مربعاً حول الغرض المتروك واحفظ. لو فيه أكثر من غرض، اضغط «قطعة ثانية» ووسّمه. لو ما فيه شي متروك، اختر «ما فيه غرض متروك».' },
+  en: { title:'Label dumping videos', rule:'Training/validation videos only — test videos are blocked',
+        name:'Your name (optional)', lang:'العربية', play:'Play / pause', mark:'Mark release moment', save:'Save & next',
+        notVisible:'Object not visible', clearBox:'Clear box',
+        steps:'1) Pause where the act begins (the person takes the item or turns to throw it) and press “Action start”. 2) Pause when the object is let go and press “Mark release moment”. 3) Pause where the act ends (the person moves away) and press “Action end”. 4) Drag a box around the dumped object. 5) Choose the kind and save.',
+        help:'Keys: Space play/pause · ← → 0.1 s · Shift+← → 1 s · B start · M release · E end · A another item · S save · N next',
+        markStart:'Action start', markEnd:'Action end', start:'Start', end:'End',
+        kind:'Kind:', littering:'Littering (small item)', dumping:'Dumping (bulky bag, several items, or from a vehicle)', unsure:'Not sure',
+        kindHelp:'Start, end and kind are optional, but they teach a model when an act begins and ends.',
+        badSpan:'The release moment must lie between start and end', signIn:'Sign in to the platform first with a reviewer account, then come back to this page.',
+        progress:(a,b)=>`${a} of ${b} labelled`, val:'val', fit:'fit', done:'done',
+        release:'Release moment', box:'Box', none:'none', annotated:'MIVIA annotated time',
+        saved:'Saved ✓', needMark:'Mark the release moment first', needBox:'Draw a box around the object or tick “Object not visible”',
+        allDone:'All videos labelled — thank you!', next:'Next without saving', loadErr:'Could not load the list',
+        itemsTitle:'Items:', addItem:'＋ Another item', item:'Item', of:'of', emptyItem:'(empty)',
+        itemsHelp:'Several items: mark the first, press “Another item” (A), then mark the next. Click an item to edit it.',
+        itemErr:n=>`Item ${n}: `,
+        setMivia:'MIVIA (fit + validation)', setAboda:'ABODA (test only)',
+        ruleAboda:'Outside data for testing only — never trained on', test:'test', markAboda:'Mark moment left behind',
+        noneLeft:'Nothing is left behind in this video', noCopy:'No browser copy yet: run evaluation/prepare_external.py',
+        stepsAboda:'1) Pause when the person starts putting the item down and press “Action start”. 2) Pause when the item is let go and press “Mark moment left behind”. 3) Pause when the person walks away and press “Action end”. 4) Drag a box around the item left behind and save. If several items are left, press “Another item” and label each. If nothing is left, tick “Nothing is left behind”.' },
+};
+let lang = (()=>{ try { return localStorage.getItem('ww.lang') || 'ar'; } catch { return 'ar'; } })();
+const $ = id => document.getElementById(id);
+const video = $('video'), canvas = $('canvas'), ctx = canvas.getContext('2d');
+let videos = [], current = null, release = null, box = null, drag = null, actStart = null, actEnd = null;
+// Several items per video: `items` holds the saved ones; release/box/actStart/actEnd edit items[sel].
+let items = [], sel = 0;
+// Which set is labelled: MIVIA (training/validation) or an outside set used only to test (ABODA).
+let ds = (()=>{ try { return localStorage.getItem('ww.labelset') || 'mivia'; } catch { return 'mivia'; } })();
+const ext = () => ds !== 'mivia';
+const withSet = url => ext() ? url + (url.includes('?') ? '&' : '?') + `dataset=${encodeURIComponent(ds)}` : url;
+// The platform's session token (same origin): the label routes need a reviewer. Without one the
+// server still answers requests made on this computer (local no-login); elsewhere it answers 401.
+const token = (() => { try { return localStorage.getItem('ww.token'); } catch { return null; } })();
+const auth = token ? { Authorization: `Bearer ${token}` } : {};
+const api = (url, opts = {}) => fetch(withSet(url), { ...opts, headers: { ...auth, ...(opts.headers || {}) } });
+
+function t(k){ return T[lang][k]; }
+function applyLang(){
+  document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-t]').forEach(e => e.textContent = t(e.dataset.t));
+  document.querySelectorAll('[data-ph]').forEach(e => e.placeholder = t(e.dataset.ph));
+  $('lang').textContent = t('lang'); $('play').textContent = t('play'); $('mark').textContent = t('mark'); $('save').textContent = t('save');
+  $('addItem').textContent = t('addItem');
+  $('next').textContent = t('next'); $('markStart').textContent = t('markStart'); $('markEnd').textContent = t('markEnd');
+  $('dataset').options[0].textContent = t('setMivia'); $('dataset').options[1].textContent = t('setAboda'); $('dataset').value = ds;
+  $('rule').textContent = ext() ? t('ruleAboda') : t('rule'); $('steps').textContent = ext() ? t('stepsAboda') : t('steps');
+  if (ext()) $('mark').textContent = t('markAboda');
+  $('kindRow').hidden = ext(); $('noneLeftWrap').hidden = !ext();
+  try { localStorage.setItem('ww.lang', lang); } catch {}
+  renderList(); renderState();
+}
+$('lang').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; applyLang(); };
+$('dataset').onchange = e => {
+  ds = e.target.value; try { localStorage.setItem('ww.labelset', ds); } catch {}
+  videos = []; current = null; video.removeAttribute('src'); video.load(); $('state').innerHTML = '';
+  applyLang(); loadList();
+};
+try { $('labeller').value = localStorage.getItem('ww.labeller') || ''; } catch {}
+$('labeller').oninput = e => { try { localStorage.setItem('ww.labeller', e.target.value); } catch {} };
+
+async function loadList(){
+  try {
+    const r = await api('/api/labels/videos');
+    if (r.status === 401 || r.status === 403) return status(t('signIn'), 'err');
+    const j = await r.json();
+    videos = j.videos; renderList();
+    const next = videos.find(v => !v.labelled) || videos[0];
+    if (next && !current) open(next.video_id);
+  } catch { status(t('loadErr'), 'err'); }
+}
+function renderList(){
+  const done = videos.filter(v => v.labelled).length;
+  $('progressText').textContent = t('progress')(done, videos.length);
+  $('progressBar').style.width = videos.length ? `${100 * done / videos.length}%` : '0';
+  $('list').innerHTML = '';
+  for (const v of videos) {
+    const b = document.createElement('button');
+    b.className = current && current.video_id === v.video_id ? 'active' : '';
+    const tag = v.split === 'test-only' ? `<span class="tag test">${t('test')}</span>` : `<span class="tag ${v.split==='validation'?'val':''}">${t(v.split==='validation'?'val':'fit')}</span>`;
+    b.innerHTML = `<span>${v.video_id.replace(/\.(mp4|avi)$/,'')}</span><span>${tag} ${v.labelled?`<span class="tag done">${t('done')}</span>`:''}</span>`;
+    b.onclick = () => open(v.video_id);
+    $('list').appendChild(b);
+  }
+}
+async function open(id){
+  const r = await api(`/api/labels/${encodeURIComponent(id)}`); const j = await r.json();
+  current = j;
+  const src = j.label;
+  items = labelObjects(src).map(o => ({ ...o, box: o.box ? o.box.slice() : null }));
+  loadItem(0, false);
+  document.querySelectorAll('input[name=kind]').forEach(e => e.checked = e.value === (src?.kind ?? ''));
+  $('noneLeft').checked = !!(j.label && j.label.abandoned === false);
+  video.src = withSet(`/api/labels/video/${encodeURIComponent(id)}` + (token ? `?token=${encodeURIComponent(token)}` : ''));
+  video.onerror = () => { if (ext()) status(t('noCopy'), 'err'); };
+  video.onloadedmetadata = () => {
+    resize();
+    // Start a little before the dataset's annotated time to save scrubbing (outside sets have none: start at 0).
+    const start = release ?? (j.annotated_time != null ? Math.max(0, j.annotated_time - 1) : 0);
+    video.currentTime = Math.min(start, Math.max(0, video.duration - 0.05));
+  };
+  renderList(); renderState(); status('');
+}
+// Older labels have one item at the top level; newer ones an "objects" list.
+function labelObjects(l){
+  if (!l || l.abandoned === false) return [];
+  if (Array.isArray(l.objects)) return l.objects;
+  return l.release_time == null ? [] : [{ release_time:l.release_time, box:l.box, visible:l.visible, action_start:l.action_start, action_end:l.action_end }];
+}
+function curItem(){ const vis = !$('hidden').checked; return { release_time: release, box: vis ? box : null, visible: vis, action_start: actStart, action_end: actEnd }; }
+function hasData(o){ return o.release_time != null || !!o.box || o.action_start != null || o.action_end != null || o.visible === false; }
+function storeItem(){ const o = curItem(); if (sel < items.length || hasData(o)) items[sel] = o; }
+function loadItem(i, redraw = true){
+  sel = i; const o = items[i] || {};
+  release = o.release_time ?? null; box = o.box ? o.box.slice() : null;
+  actStart = o.action_start ?? null; actEnd = o.action_end ?? null; $('hidden').checked = o.visible === false;
+  renderItems(); if (redraw) { draw(); renderState(); }
+}
+function renderItems(){
+  const c = $('chips'); c.innerHTML = '';
+  const n = Math.max(items.length, sel + 1);
+  for (let i = 0; i < n; i++) {
+    const o = i === sel ? curItem() : items[i];
+    const b = document.createElement('span'); b.className = 'chip' + (i === sel ? ' active' : '');
+    const label = o && o.release_time != null ? `${o.release_time.toFixed(2)} s` : t('emptyItem');
+    b.innerHTML = `<span>${i + 1}: <span class="time">${label}</span></span>`;
+    b.onclick = () => { if (i !== sel) { storeItem(); loadItem(i); } };
+    if (n > 1) {
+      const x = document.createElement('button'); x.className = 'x'; x.textContent = '×'; x.title = 'delete';
+      x.onclick = ev => { ev.stopPropagation(); removeItem(i); };
+      b.appendChild(x);
+    }
+    c.appendChild(b);
+  }
+}
+function removeItem(i){
+  storeItem();
+  if (i < items.length) items.splice(i, 1);
+  loadItem(Math.min(sel > i ? sel - 1 : sel, Math.max(0, items.length - 1)));
+  if (!items.length) loadItem(0);
+}
+$('addItem').onclick = () => {
+  storeItem();
+  if (sel >= items.length) return status(t('needMark'), 'err');      // the current one is still empty
+  loadItem(items.length); status('');
+};
+function status(msg, cls){ $('status').textContent = msg; $('status').className = cls || ''; }
+function spanOk(){ return actStart == null || actEnd == null || release == null || (actStart <= release && release <= actEnd); }
+function renderState(){
+  if (!current) return;
+  if (!spanOk()) status(t('badSpan'), 'err');
+  else if ($('status').textContent === t('badSpan') || $('status').textContent === t('needMark') || $('status').textContent === t('needBox')) status('');
+  const r = release == null ? t('none') : `${release.toFixed(2)} s`;
+  if (ext() && $('noneLeft').checked) { $('state').innerHTML = `<b>${current.video_id}</b> · ${t('noneLeft')}`; return; }
+  const b = $('hidden').checked ? t('notVisible') : box ? box.map(v => Math.round(v)).join(', ') : t('none');
+  const a = current.annotated_time == null ? '—' : `${current.annotated_time} s`, rel = ext() ? t('markAboda') : t('release');
+  const fmt = v => v == null ? t('none') : `${v.toFixed(2)} s`;
+  renderItems();
+  const which = Math.max(items.length, sel + 1) > 1 ? ` · ${t('item')} ${sel + 1} ${t('of')} ${Math.max(items.length, sel + 1)}` : '';
+  $('state').innerHTML = `<b>${current.video_id}</b>${which} · ${t('start')}: <span class="time">${fmt(actStart)}</span> · ${rel}: <span class="time">${r}</span> · ${t('end')}: <span class="time">${fmt(actEnd)}</span> · ${t('box')}: <span class="time">${b}</span> ${ext() ? '' : ` · <span class="muted">${t('annotated')}: ${a}</span>`}`;
+}
+
+// ---- drawing: canvas pixels <-> video pixels (video is letterboxed inside its element)
+function resize(){
+  const rect = video.getBoundingClientRect();
+  canvas.width = rect.width * devicePixelRatio; canvas.height = rect.height * devicePixelRatio; draw();
+}
+function frameRect(){
+  const W = canvas.width, H = canvas.height, vw = video.videoWidth || 16, vh = video.videoHeight || 9;
+  const s = Math.min(W / vw, H / vh); return { x:(W - vw*s)/2, y:(H - vh*s)/2, s };
+}
+function toVideo(ev){
+  const rect = canvas.getBoundingClientRect(), f = frameRect();
+  const cx = (ev.clientX - rect.left) * devicePixelRatio, cy = (ev.clientY - rect.top) * devicePixelRatio;
+  return [Math.max(0, Math.min(video.videoWidth, (cx - f.x) / f.s)), Math.max(0, Math.min(video.videoHeight, (cy - f.y) / f.s))];
+}
+function draw(){
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  if (ext() && $('noneLeft').checked) return;
+  const f = frameRect();
+  items.forEach((o, i) => {               // the other items: orange with their number
+    if (i === sel || !o || !o.box) return;
+    const x = f.x + o.box[0] * f.s, y = f.y + o.box[1] * f.s;
+    ctx.lineWidth = 2 * devicePixelRatio; ctx.strokeStyle = '#FF9500'; ctx.strokeRect(x, y, (o.box[2] - o.box[0]) * f.s, (o.box[3] - o.box[1]) * f.s);
+    ctx.fillStyle = '#FF9500'; ctx.font = `${14 * devicePixelRatio}px sans-serif`; ctx.fillText(String(i + 1), x + 3, y - 4);
+  });
+  const b = drag ? [drag[0], drag[1], drag[2], drag[3]] : box;
+  if (!b || $('hidden').checked) return;
+  const x1 = f.x + Math.min(b[0], b[2]) * f.s, y1 = f.y + Math.min(b[1], b[3]) * f.s;
+  const w = Math.abs(b[2] - b[0]) * f.s, h = Math.abs(b[3] - b[1]) * f.s;
+  ctx.lineWidth = 3 * devicePixelRatio; ctx.strokeStyle = '#FF3B30'; ctx.strokeRect(x1, y1, w, h);
+  ctx.beginPath(); ctx.arc(x1 + w/2, y1 + h/2, Math.max(w, h) * 0.75 + 10, 0, 2 * Math.PI); ctx.stroke();
+}
+canvas.addEventListener('pointerdown', ev => { video.pause(); const p = toVideo(ev); drag = [p[0], p[1], p[0], p[1]]; canvas.setPointerCapture(ev.pointerId); });
+canvas.addEventListener('pointermove', ev => { if (!drag) return; const p = toVideo(ev); drag[2] = p[0]; drag[3] = p[1]; draw(); });
+canvas.addEventListener('pointerup', () => {
+  if (!drag) return;
+  const b = [Math.min(drag[0], drag[2]), Math.min(drag[1], drag[3]), Math.max(drag[0], drag[2]), Math.max(drag[1], drag[3])];
+  drag = null;
+  if (b[2] - b[0] >= 3 && b[3] - b[1] >= 3) { box = b; $('hidden').checked = false; }
+  draw(); renderState();
+});
+window.addEventListener('resize', resize);
+video.addEventListener('timeupdate', () => { $('clock').textContent = `${video.currentTime.toFixed(2)} s`; });
+video.addEventListener('seeked', () => { $('clock').textContent = `${video.currentTime.toFixed(2)} s`; });
+
+function step(s){ video.pause(); video.currentTime = Math.max(0, Math.min(video.duration || 0, video.currentTime + s)); }
+document.querySelectorAll('[data-step]').forEach(b => b.onclick = () => step(parseFloat(b.dataset.step)));
+$('play').onclick = () => video.paused ? video.play() : video.pause();
+const now = () => Math.round(video.currentTime * 100) / 100;
+$('mark').onclick = () => { release = now(); renderState(); };
+$('markStart').onclick = () => { actStart = now(); renderState(); };
+$('markEnd').onclick = () => { actEnd = now(); renderState(); };
+$('hidden').onchange = () => { draw(); renderState(); };
+$('noneLeft').onchange = () => { draw(); renderState(); };
+$('clearBox').onclick = () => { box = null; draw(); renderState(); };
+$('save').onclick = save;
+
+async function save(){
+  if (!current) return;
+  const noneLeft = ext() && $('noneLeft').checked;
+  storeItem();
+  const objs = items.filter(hasData);
+  if (!noneLeft) {
+    if (!objs.length) return status(t('needMark'), 'err');
+    for (let i = 0; i < objs.length; i++) {
+      const o = objs[i], pre = objs.length > 1 ? t('itemErr')(i + 1) : '';
+      const bad = o.release_time == null ? 'needMark' : (o.visible && !o.box) ? 'needBox'
+        : (o.action_start != null && o.action_end != null && !(o.action_start <= o.release_time && o.release_time <= o.action_end)) ? 'badSpan' : null;
+      if (bad) { loadItem(items.indexOf(o)); return status(pre + t(bad), 'err'); }
+    }
+  }
+  const kind = ext() ? null : document.querySelector('input[name=kind]:checked')?.value || null;
+  const body = noneLeft
+    ? { abandoned: false, frame_size: [video.videoWidth, video.videoHeight], labeller: $('labeller').value }
+    : { objects: objs, frame_size: [video.videoWidth, video.videoHeight], labeller: $('labeller').value, kind, abandoned: true };
+  const r = await api(`/api/labels/${encodeURIComponent(current.video_id)}`,
+                        { method:'PUT', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify(body) });
+  if (!r.ok) { const j = await r.json().catch(() => ({})); return status(j.detail || `HTTP ${r.status}`, 'err'); }
+  const v = videos.find(x => x.video_id === current.video_id); if (v) v.labelled = true;
+  status(t('saved'), 'ok'); renderList();
+  const i = videos.findIndex(x => x.video_id === current.video_id);
+  const next = videos.slice(i + 1).find(x => !x.labelled) || videos.find(x => !x.labelled);
+  if (next) open(next.video_id); else status(t('allDone'), 'ok');
+}
+$('next').onclick = () => next();
+function next(){ const i = videos.findIndex(x => current && x.video_id === current.video_id); if (videos[i+1]) open(videos[i+1].video_id); }
+
+document.addEventListener('keydown', ev => {
+  if (ev.target.tagName === 'INPUT' && ev.target.type === 'text') return;
+  const k = ({ KeyM:'m', KeyB:'b', KeyE:'e', KeyS:'s', KeyN:'n', KeyA:'a', Space:' ' })[ev.code] || ev.key.toLowerCase(), back = lang === 'ar' ? 'arrowright' : 'arrowleft', fwd = lang === 'ar' ? 'arrowleft' : 'arrowright';
+  if (k === ' ') { ev.preventDefault(); $('play').click(); }
+  else if (k === back) { ev.preventDefault(); step(ev.shiftKey ? -1 : -0.1); }
+  else if (k === fwd) { ev.preventDefault(); step(ev.shiftKey ? 1 : 0.1); }
+  else if (k === 'm') $('mark').click();
+  else if (k === 'b') $('markStart').click();
+  else if (k === 'e') $('markEnd').click();
+  else if (k === 's') { ev.preventDefault(); save(); }
+  else if (k === 'n') next();
+  else if (k === 'a') $('addItem').click();
+});
+applyLang(); loadList();
+</script>
+</body>
+</html>

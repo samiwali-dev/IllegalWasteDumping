@@ -1,0 +1,21 @@
+{
+ "weights": {
+  "movinet_window": 1,
+  "movinet_clip": 1,
+  "mlp": 1
+ },
+ "threshold": 0.5,
+ "validation": {
+  "threshold": 0.5,
+  "accuracy": 0.875,
+  "macro_f1": 0.875,
+  "precision": 0.875,
+  "recall": 0.875,
+  "tp": 35,
+  "fp": 5,
+  "fn": 5,
+  "tn": 35,
+  "auc": 0.8981
+ },
+ "selected_on": "validation 80 (official train); test unused"
+}

@@ -1,0 +1,24 @@
+{
+  "note": "Diagnostic only, source room screenshot already contains an old embedded overlay. Not a clean camera benchmark. Not used in training.",
+  "predictions": [
+    {
+      "file": "reported_room.png",
+      "boxes": [
+        [
+          0.6399154663085938,
+          263.31427001953125,
+          67.142822265625,
+          315.86761474609375
+        ]
+      ],
+      "scores": [
+        0.7813990712165833
+      ]
+    },
+    {
+      "file": "reported_strap_crop.png",
+      "boxes": [],
+      "scores": []
+    }
+  ]
+}

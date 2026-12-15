@@ -1,0 +1,16 @@
+# Wastewatch v4 (torch/torchvision installed separately: CUDA or CPU build)
+numpy==2.5.5
+opencv-python==5.1.0.95
+scikit-learn==1.9.1
+joblib==1.6.0
+ultralytics==8.4.224
+lap==0.5.14
+ftfy==6.3.1
+regex
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+python-multipart
+git+https://github.com/ultralytics/CLIP.git
+../third_party/movinet_pytorch-0.2.2-py3-none-any.whl
+pytest==9.2.0
+httpx
