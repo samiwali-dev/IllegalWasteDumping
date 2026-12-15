@@ -85,6 +85,7 @@ def test_bad_external_label(ext, kw):
         labels.save_external("aboda", "video1.avi", **args)
 
 
+@pytest.mark.mivia
 def test_api_external_flow(ext, app_client, reviewer, viewer):
     q = "?dataset=aboda"
     assert app_client.get("/api/labels/videos" + q, headers=viewer).status_code == 403

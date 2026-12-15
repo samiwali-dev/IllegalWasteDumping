@@ -76,6 +76,8 @@ Then measure the drop rule and the box against your labels: `python wastewatch/e
 
 ## Run
 ```powershell
+# once after cloning: .venv + PyTorch (CUDA if an NVIDIA GPU is found, else CPU) + requirements
+powershell -ExecutionPolicy Bypass -File .\wastewatch\setup.ps1
 # server + website + labelling page (http://localhost:8100)
 powershell -ExecutionPolicy Bypass -File .\wastewatch\run.ps1
 # or directly

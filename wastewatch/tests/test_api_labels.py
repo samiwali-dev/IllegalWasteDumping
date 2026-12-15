@@ -1,5 +1,7 @@
 import pytest
 
+pytestmark = pytest.mark.mivia
+
 from wastewatch import config, protocol
 
 

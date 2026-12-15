@@ -33,6 +33,7 @@ def test_me_and_roles(app_client, admin, reviewer, viewer):
     assert len(app_client.get("/api/users", headers=admin).json()) >= 3
 
 
+@pytest.mark.mivia
 def test_viewer_cannot_submit_analysis(app_client, viewer):
     v = protocol.validation_videos()[0]
     assert app_client.post("/api/analyses/sample", headers=viewer, json=dict(video_id=v.video_id)).status_code == 403
@@ -128,6 +129,7 @@ def test_signed_media_links(app_client, viewer):
     assert app_client.get(other).status_code in (403, 404)
 
 
+@pytest.mark.mivia
 def test_exports(app_client, viewer):
     _make_incident()
     csv_r = app_client.get("/api/incidents/export.csv", headers=viewer)
@@ -205,11 +207,13 @@ def test_incident_delete_refuses_odd_ids(app_client):
     assert incidents.delete("..") is False and incidents.delete("../x") is False
 
 
+@pytest.mark.mivia
 def test_bad_mode_rejected(app_client, reviewer):
     v = protocol.validation_videos()[0]
     assert app_client.post("/api/analyses/sample", headers=reviewer, json=dict(video_id=v.video_id, mode="turbo")).status_code == 422
 
 
+@pytest.mark.mivia
 def test_public_reports_and_datasets(app_client):
     ev = app_client.get("/api/evaluation").json()
     ids = {r["id"] for r in ev["classification"]}
@@ -224,6 +228,7 @@ def test_public_reports_and_datasets(app_client):
 # ------------------------------------------------------------------ end-to-end analysis job on a real validation video (GPU/CPU)
 
 @pytest.mark.slow
+@pytest.mark.mivia
 def test_real_analysis_job(app_client, reviewer, viewer):
     v = min((x for x in protocol.validation_videos() if x.label == 1), key=lambda x: x.duration)
     job = app_client.post("/api/analyses/sample", headers=reviewer, json=dict(video_id=v.video_id, mode="fast")).json()
@@ -249,6 +254,7 @@ def test_real_analysis_job(app_client, reviewer, viewer):
     assert any(h["id"] == job["id"] for h in hist)
 
 
+@pytest.mark.mivia
 def test_cancel_queued_job(app_client, reviewer):
     from wastewatch import jobs
     jobs.stop()                               # hold the worker so the job stays queued

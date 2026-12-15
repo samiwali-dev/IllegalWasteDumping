@@ -13,6 +13,18 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "backend"))
 import pytest  # noqa: E402
 
 
+def pytest_collection_modifyitems(config, items):
+    # A fresh clone has no datasets/ folder (the videos are not in git): skip, with the reason,
+    # the tests that read MIVIA videos or splits instead of failing them.
+    from wastewatch import config as ww
+    if ww.MIVIA.is_dir():
+        return
+    skip = pytest.mark.skip(reason=f"needs the MIVIA-IWDD 500 dataset at {ww.MIVIA}")
+    for item in items:
+        if "mivia" in item.keywords:
+            item.add_marker(skip)
+
+
 @pytest.fixture(scope="session")
 def app_client():
     from fastapi.testclient import TestClient
