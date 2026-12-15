@@ -6,7 +6,7 @@ import { cleanBase } from '../api';
 import { useI18n } from '../i18n';
 import { Button, Card, Col, ErrorText, Eyebrow, Field, H1, Muted, Row, T, useTheme } from '../ui';
 
-export default function LoginScreen() {
+export default function LoginScreen({ onCancel }) {
   const c = useTheme();
   const { t } = useI18n();
   const { login, base, setBase, health } = useAuth();
@@ -43,6 +43,7 @@ export default function LoginScreen() {
           {showServer ? <Field label={t('serverAddress')} value={address} onChangeText={setAddress} hint={t('serverHint')} /> : null}
           <ErrorText>{error}</ErrorText>
           <Button primary onPress={submit} busy={busy}>{t('signIn')}</Button>
+          {onCancel ? <Button ghost onPress={onCancel}>{t('continueAsGuest')}</Button> : null}
           <Row justify="space-between">
             <Row gap={6}>
               <View style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: health ? c.ok : c.lineStrong }} />

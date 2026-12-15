@@ -55,7 +55,7 @@ export default function HomeScreen({ go }) {
                   <Chip tone={health.locator_trained ? 'brand' : 'warn'}>{health.locator_trained ? t('locatorTrained') : t('locatorDefault')}</Chip>
                 </Row>
               ) : null}
-              <Muted>{`${t('signedInAs')} ${user.display_name || user.username} · ${t(`role_${user.role}`)}`}</Muted>
+              <Muted>{`${t('signedInAs')} ${user.guest ? t('guestName') : user.display_name || user.username} · ${t(`role_${user.role}`)}`}</Muted>
             </Card>
           </Col>
           <Col gap={16}>

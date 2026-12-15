@@ -90,7 +90,7 @@ function bindGlow() {
 function Shell({ lang, setLang, themeMode, setThemeMode }) {
   const c = useTheme();
   const t = makeT(lang);
-  const { user, checking, health, logout } = useAuth();
+  const { user, checking, health, logout, loginOpen, setLoginOpen } = useAuth();
   const { width } = useWindowDimensions();
   const wide = width >= 900;
   const [route, setRoute] = useState({ page: 'home', params: null });
@@ -102,7 +102,7 @@ function Shell({ lang, setLang, themeMode, setThemeMode }) {
   const toggleTheme = () => setThemeMode(c.mode === 'dark' ? 'light' : 'dark');
 
   if (checking) return <View style={{ flex: 1, backgroundColor: c.bg }}>{css}</View>;
-  if (!user) {
+  if (user.guest && loginOpen) {
     return (
       <SafeAreaView style={{ flex: 1, backgroundColor: Platform.OS === 'web' ? 'transparent' : c.bg }}>
         {css}<StatusBar style={c.mode === 'dark' ? 'light' : 'dark'} />
@@ -111,7 +111,7 @@ function Shell({ lang, setLang, themeMode, setThemeMode }) {
             <LangButton lang={lang} setLang={setLang} t={t} />
             <ThemeButton c={c} onPress={toggleTheme} t={t} />
           </View>
-          <LoginScreen />
+          <LoginScreen onCancel={() => setLoginOpen(false)} />
         </ScrollView>
       </SafeAreaView>
     );
@@ -138,7 +138,8 @@ function Shell({ lang, setLang, themeMode, setThemeMode }) {
   const tools = (
     <View style={{ flexDirection: 'row', gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
       <LangButton lang={lang} setLang={setLang} t={t} />
-      {user.local ? null : <SmallButton onPress={logout} label={t('signOut')} />}
+      {user.guest ? <SmallButton onPress={() => setLoginOpen(true)} label={t('signIn')} />
+        : user.local ? null : <SmallButton onPress={logout} label={t('signOut')} />}
       <ThemeButton c={c} onPress={toggleTheme} t={t} />
     </View>
   );
@@ -168,7 +169,7 @@ function Shell({ lang, setLang, themeMode, setThemeMode }) {
                   <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 2 }}>{pages.map(([id, key]) => pill(route.page === id, () => go(id), t(key), id))}</View>
                 </View>
               ))}
-              <T size={12} tone="muted">{`${user.display_name || user.username} · ${t(`role_${user.role}`)}`}</T>
+              <T size={12} tone="muted">{`${user.guest ? t('guestName') : user.display_name || user.username} · ${t(`role_${user.role}`)}`}</T>
               {tools}
             </View>
           ) : null}
@@ -183,7 +184,7 @@ function Shell({ lang, setLang, themeMode, setThemeMode }) {
         </View>
         <View style={{ alignItems: 'center', paddingHorizontal: 18, paddingVertical: 22, gap: 4 }}>
           <T size={12} tone="faint" style={{ textAlign: 'center' }}>{t('footer')}</T>
-          <T size={11.5} tone="faint">{`${user.display_name || user.username} · ${t(`role_${user.role}`)}${user.local ? ` · ${t('localNoLogin')}` : ''}`}</T>
+          <T size={11.5} tone="faint">{`${user.guest ? t('guestName') : user.display_name || user.username} · ${t(`role_${user.role}`)}${user.local ? ` · ${t('localNoLogin')}` : ''}`}</T>
         </View>
       </ScrollView>
     </SafeAreaView>

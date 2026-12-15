@@ -11,6 +11,9 @@ export const store = {
 
 const ROLE_RANK = { viewer: 1, reviewer: 2, admin: 3 };
 export const can = (user, role) => !!user && (ROLE_RANK[user.role] || 0) >= ROLE_RANK[role];
+// Visitors who have not signed in browse as a guest: every page opens, nothing can be changed
+// (role 'guest' ranks below viewer), and whatever the server refuses shows as its own error.
+export const GUEST = Object.freeze({ username: 'guest', display_name: null, role: 'guest', guest: true });
 
 const AuthContext = createContext(null);
 export const useAuth = () => useContext(AuthContext);
@@ -21,6 +24,7 @@ export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [checking, setChecking] = useState(true);
   const [health, setHealth] = useState(null);
+  const [loginOpen, setLoginOpen] = useState(false);
 
   const signOutLocal = useCallback(() => { store.set('ww.token', null); setToken(null); setUser(null); }, []);
   const api = useMemo(() => client(base, token, signOutLocal), [base, token, signOutLocal]);
@@ -52,11 +56,12 @@ export function AuthProvider({ children }) {
     store.set('ww.token', r.token);
     setToken(r.token);
     setUser(r.user);
+    setLoginOpen(false);
     return r.user;
   };
   const logout = async () => { try { await api.logout(); } catch {} signOutLocal(); };
   const setBase = b => { store.set('ww.base', b); setBaseState(b); };
 
-  const value = { base, setBase, token, user, setUser, api, login, logout, checking, health, refreshHealth, can: role => can(user, role) };
+  const value = { base, setBase, token, user: user || GUEST, signedIn: !!user, setUser, loginOpen, setLoginOpen, api, login, logout, checking, health, refreshHealth, can: role => can(user || GUEST, role) };
   return React.createElement(AuthContext.Provider, { value }, children);
 }

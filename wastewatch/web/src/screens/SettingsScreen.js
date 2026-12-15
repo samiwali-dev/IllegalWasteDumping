@@ -89,7 +89,7 @@ function SettingsTab({ themeMode, setThemeMode }) {
 
 function AccountTab() {
   const { t } = useI18n();
-  const { api, user, logout } = useAuth();
+  const { api, user, logout, setLoginOpen } = useAuth();
   const [current, setCurrent] = useState('');
   const [next, setNext] = useState('');
   const [msg, setMsg] = useState('');
@@ -105,15 +105,16 @@ function AccountTab() {
         <KV k={t('displayName')} v={user.display_name || '—'} />
         <KV k={t('role')} v={t(`role_${user.role}`)} />
         <Muted>{t(`roleDesc_${user.role}`)}</Muted>
-        {user.local ? <Muted>{t('localNoLogin')}</Muted> : <Row><Button onPress={logout}>{t('signOut')}</Button></Row>}
+        {user.guest ? <Row><Button primary onPress={() => setLoginOpen(true)}>{t('signIn')}</Button></Row>
+          : user.local ? <Muted>{t('localNoLogin')}</Muted> : <Row><Button onPress={logout}>{t('signOut')}</Button></Row>}
       </Card>
-      <Card title={t('changePassword')}>
+      {user.guest ? null : <Card title={t('changePassword')}>
         <Field label={t('currentPassword')} value={current} onChangeText={setCurrent} secure />
         <Field label={t('newPassword')} value={next} onChangeText={setNext} secure hint={t('passwordRule')} />
         <ErrorText>{error}</ErrorText>
         {msg ? <Notice tone="ok">{msg}</Notice> : null}
         <Row><Button primary onPress={change} disabled={!current || next.length < 10}>{t('changePassword')}</Button></Row>
-      </Card>
+      </Card>}
     </Grid>
   );
 }

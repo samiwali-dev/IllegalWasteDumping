@@ -19,6 +19,7 @@ export const STRINGS = {
     connect: 'اتصال',
     // roles
     role: 'الدور', role_viewer: 'مشاهد', role_reviewer: 'مراجع', role_admin: 'مدير',
+    role_guest: 'زائر', roleDesc_guest: 'يتصفح الصفحات بدون تسجيل دخول ولا يقدر يغيّر شيء؛ التحليل والحوادث تحتاج خادم وحساب.', guestName: 'زائر', continueAsGuest: 'المتابعة كزائر',
     roleDesc_viewer: 'يشاهد الحوادث والتحليلات والتقارير فقط.', roleDesc_reviewer: 'يحلل الفيديو ويستخدم المراقبة المباشرة ويراجع الحوادث.',
     roleDesc_admin: 'كل صلاحيات المراجع مع الإعدادات والمستخدمين والتدريب والحذف.',
     // home
@@ -190,6 +191,7 @@ export const STRINGS = {
     loginThrottled: 'Too many attempts; wait a moment and try again.', firstAdminHint: 'The first admin account is created when the server first starts; its password is in data/initial_admin.txt on the server machine.',
     connect: 'Connect',
     role: 'Role', role_viewer: 'Viewer', role_reviewer: 'Reviewer', role_admin: 'Admin',
+    role_guest: 'Guest', roleDesc_guest: 'Browses the pages without signing in and cannot change anything; analysis and incidents need a server and an account.', guestName: 'Guest', continueAsGuest: 'Continue as guest',
     roleDesc_viewer: 'Can view incidents, analytics and reports.', roleDesc_reviewer: 'Can analyse videos, use live monitoring and review incidents.',
     roleDesc_admin: 'Everything a reviewer can do, plus settings, users, training and deletion.',
     homeEyebrow: 'Overview', homeTitle: 'AI-assisted littering detection',

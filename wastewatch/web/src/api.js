@@ -48,7 +48,9 @@ export function client(base, token, onUnauthorized) {
     }
     const text = await response.text();
     let body = null;
-    try { body = text ? JSON.parse(text) : null; } catch { body = { detail: text }; }
+    // The API always answers JSON; a web page here (a static host such as Vercel, or a 404 page)
+    // means no WasteWatch server is at this address, so say that instead of showing the page.
+    try { body = text ? JSON.parse(text) : null; } catch { throw new ApiError('Server unreachable: no WasteWatch server at this address', 0); }
     if (response.status === 401 && token && onUnauthorized) onUnauthorized();
     if (!response.ok) {
       const detail = Array.isArray(body?.detail) ? body.detail.map(d => d.msg).join('; ') : body?.detail || body?.error;
